@@ -175,74 +175,98 @@ Click any category below to expand and view the included items.
 
 <details>
 <summary><b>Desert Eagle</b></summary>
-<br>
+<blockquote>
 
-| <img src="LINK_IMG" width="100%"><br><sub><b>Desert Eagle</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
 | :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
 
+</blockquote>
 </details>
 
 <details>
 <summary><b>Dual Berettas</b></summary>
-<br>
+<blockquote>
 
-| <img src="LINK_IMG" width="100%"><br><sub><b>Dual Berettas</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
 | :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
 
+</blockquote>
 </details>
 
 <details>
 <summary><b>Five-SeveN</b></summary>
-<br>
+<blockquote>
 
-| <img src="LINK_IMG" width="100%"><br><sub><b>Five-SeveN</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
 | :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
 
+</blockquote>
 </details>
 
 <details>
 <summary><b>Glock-18</b></summary>
-<br>
+<blockquote>
 
-| <img src="LINK_IMG" width="100%"><br><sub><b>Glock-18</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
 | :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
 
+</blockquote>
 </details>
 
 <details>
 <summary><b>P250</b></summary>
-<br>
+<blockquote>
 
-| <img src="LINK_IMG" width="100%"><br><sub><b>P250</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
 | :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
 
+</blockquote>
 </details>
 
 <details>
 <summary><b>R8 Revolver</b></summary>
-<br>
+<blockquote>
 
-| <img src="LINK_IMG" width="100%"><br><sub><b>R8 Revolver</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
 | :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
 
+</blockquote>
 </details>
 
 <details>
 <summary><b>Tec-9</b></summary>
-<br>
+<blockquote>
 
-| <img src="LINK_IMG" width="100%"><br><sub><b>Tec-9</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
 | :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
 
+</blockquote>
 </details>
 
 <details>
 <summary><b>USP-S</b></summary>
-<br>
+<blockquote>
 
-| <img src="LINK_IMG" width="100%"><br><sub><b>USP-S</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
 | :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
 
+</blockquote>
 </details>
 
 </blockquote>
@@ -254,29 +278,38 @@ Click any category below to expand and view the included items.
 
 <details>
 <summary><b>MAC-10</b></summary>
-<br>
+<blockquote>
 
-| <img src="LINK_IMG" width="100%"><br><sub><b>MAC-10</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
 | :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
 
+</blockquote>
 </details>
 
 <details>
 <summary><b>MP9</b></summary>
-<br>
+<blockquote>
 
-| <img src="LINK_IMG" width="100%"><br><sub><b>MP9</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
 | :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
 
+</blockquote>
 </details>
 
 <details>
 <summary><b>P90</b></summary>
-<br>
+<blockquote>
 
-| <img src="LINK_IMG" width="100%"><br><sub><b>P90</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
 | :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
 
+</blockquote>
 </details>
 
 </blockquote>
@@ -288,47 +321,62 @@ Click any category below to expand and view the included items.
 
 <details>
 <summary><b>MAG-7</b></summary>
-<br>
+<blockquote>
 
-| <img src="LINK_IMG" width="100%"><br><sub><b>MAG-7</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
 | :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
 
+</blockquote>
 </details>
 
 <details>
 <summary><b>Negev</b></summary>
-<br>
+<blockquote>
 
-| <img src="LINK_IMG" width="100%"><br><sub><b>Negev</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
 | :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
 
+</blockquote>
 </details>
 
 <details>
 <summary><b>Nova</b></summary>
-<br>
+<blockquote>
 
-| <img src="LINK_IMG" width="100%"><br><sub><b>Nova</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
 | :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
 
+</blockquote>
 </details>
 
 <details>
 <summary><b>Sawed-Off</b></summary>
-<br>
+<blockquote>
 
-| <img src="LINK_IMG" width="100%"><br><sub><b>Sawed-Off</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
 | :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
 
+</blockquote>
 </details>
 
 <details>
 <summary><b>XM1014</b></summary>
-<br>
+<blockquote>
 
-| <img src="LINK_IMG" width="100%"><br><sub><b>XM1014</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
 | :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
 
+</blockquote>
 </details>
 
 </blockquote>
@@ -340,34 +388,208 @@ Click any category below to expand and view the included items.
 
 <details>
 <summary><b>🛡️ Counter-Terrorist (CT)</b></summary>
-<br>
+<blockquote>
 
-| <img src="LINK_IMG" width="100%"><br><sub><b>Gut Knife</b></sub> |
+<details>
+<summary><b>Gut Knife</b></summary>
+<blockquote>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
 | :---: |
-| <img src="LINK_IMG" width="100%"><br><sub><b>Karambit</b></sub> |
-| <img src="LINK_IMG" width="100%"><br><sub><b>M9 Bayonet</b></sub> |
-| <img src="LINK_IMG" width="100%"><br><sub><b>Skeleton Knife</b></sub> |
-| <img src="LINK_IMG" width="100%"><br><sub><b>Butterfly Knife</b></sub> |
-| <img src="LINK_IMG" width="100%"><br><sub><b>Flip Knife</b></sub> |
-| <img src="LINK_IMG" width="100%"><br><sub><b>Stiletto Knife</b></sub> |
-| <img src="LINK_IMG" width="100%"><br><sub><b>Kukri Knife</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
 
+</blockquote>
+</details>
+
+<details>
+<summary><b>Karambit</b></summary>
+<blockquote>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
+| :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
+
+</blockquote>
+</details>
+
+<details>
+<summary><b>M9 Bayonet</b></summary>
+<blockquote>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
+| :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
+
+</blockquote>
+</details>
+
+<details>
+<summary><b>Skeleton Knife</b></summary>
+<blockquote>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
+| :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
+
+</blockquote>
+</details>
+
+<details>
+<summary><b>Butterfly Knife</b></summary>
+<blockquote>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
+| :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
+
+</blockquote>
+</details>
+
+<details>
+<summary><b>Flip Knife</b></summary>
+<blockquote>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
+| :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
+
+</blockquote>
+</details>
+
+<details>
+<summary><b>Stiletto Knife</b></summary>
+<blockquote>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
+| :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
+
+</blockquote>
+</details>
+
+<details>
+<summary><b>Kukri Knife</b></summary>
+<blockquote>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
+| :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
+
+</blockquote>
+</details>
+
+</blockquote>
 </details>
 
 <details>
 <summary><b>💣 Terrorist (T)</b></summary>
-<br>
+<blockquote>
 
-| <img src="LINK_IMG" width="100%"><br><sub><b>Gut Knife</b></sub> |
+<details>
+<summary><b>Gut Knife</b></summary>
+<blockquote>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
 | :---: |
-| <img src="LINK_IMG" width="100%"><br><sub><b>Karambit</b></sub> |
-| <img src="LINK_IMG" width="100%"><br><sub><b>M9 Bayonet</b></sub> |
-| <img src="LINK_IMG" width="100%"><br><sub><b>Skeleton Knife</b></sub> |
-| <img src="LINK_IMG" width="100%"><br><sub><b>Butterfly Knife</b></sub> |
-| <img src="LINK_IMG" width="100%"><br><sub><b>Flip Knife</b></sub> |
-| <img src="LINK_IMG" width="100%"><br><sub><b>Stiletto Knife</b></sub> |
-| <img src="LINK_IMG" width="100%"><br><sub><b>Kukri Knife</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
 
+</blockquote>
+</details>
+
+<details>
+<summary><b>Karambit</b></summary>
+<blockquote>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
+| :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
+
+</blockquote>
+</details>
+
+<details>
+<summary><b>M9 Bayonet</b></summary>
+<blockquote>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
+| :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
+
+</blockquote>
+</details>
+
+<details>
+<summary><b>Skeleton Knife</b></summary>
+<blockquote>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
+| :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
+
+</blockquote>
+</details>
+
+<details>
+<summary><b>Butterfly Knife</b></summary>
+<blockquote>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
+| :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
+
+</blockquote>
+</details>
+
+<details>
+<summary><b>Flip Knife</b></summary>
+<blockquote>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
+| :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
+
+</blockquote>
+</details>
+
+<details>
+<summary><b>Stiletto Knife</b></summary>
+<blockquote>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
+| :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
+
+</blockquote>
+</details>
+
+<details>
+<summary><b>Kukri Knife</b></summary>
+<blockquote>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
+| :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
+
+</blockquote>
+</details>
+
+</blockquote>
 </details>
 
 </blockquote>
@@ -379,28 +601,136 @@ Click any category below to expand and view the included items.
 
 <details>
 <summary><b>🛡️ CT Gloves</b></summary>
-<br>
+<blockquote>
 
-| <img src="LINK_IMG" width="100%"><br><sub><b>Driver Gloves</b></sub> |
+<details>
+<summary><b>Driver Gloves</b></summary>
+<blockquote>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
 | :---: |
-| <img src="LINK_IMG" width="100%"><br><sub><b>Hand Wraps</b></sub> |
-| <img src="LINK_IMG" width="100%"><br><sub><b>Operator Gloves</b></sub> |
-| <img src="LINK_IMG" width="100%"><br><sub><b>Sport Gloves</b></sub> |
-| <img src="LINK_IMG" width="100%"><br><sub><b>CT Default Gloves</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
 
+</blockquote>
+</details>
+
+<details>
+<summary><b>Hand Wraps</b></summary>
+<blockquote>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
+| :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
+
+</blockquote>
+</details>
+
+<details>
+<summary><b>Operator Gloves</b></summary>
+<blockquote>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
+| :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
+
+</blockquote>
+</details>
+
+<details>
+<summary><b>Sport Gloves</b></summary>
+<blockquote>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
+| :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
+
+</blockquote>
+</details>
+
+<details>
+<summary><b>CT Default Gloves</b></summary>
+<blockquote>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
+| :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
+
+</blockquote>
+</details>
+
+</blockquote>
 </details>
 
 <details>
 <summary><b>💣 T Gloves</b></summary>
-<br>
+<blockquote>
 
-| <img src="LINK_IMG" width="100%"><br><sub><b>Driver Gloves</b></sub> |
+<details>
+<summary><b>Driver Gloves</b></summary>
+<blockquote>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
 | :---: |
-| <img src="LINK_IMG" width="100%"><br><sub><b>Hand Wraps</b></sub> |
-| <img src="LINK_IMG" width="100%"><br><sub><b>Operator Gloves</b></sub> |
-| <img src="LINK_IMG" width="100%"><br><sub><b>Sport Gloves</b></sub> |
-| <img src="LINK_IMG" width="100%"><br><sub><b>T Default Gloves</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
 
+</blockquote>
+</details>
+
+<details>
+<summary><b>Hand Wraps</b></summary>
+<blockquote>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
+| :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
+
+</blockquote>
+</details>
+
+<details>
+<summary><b>Operator Gloves</b></summary>
+<blockquote>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
+| :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
+
+</blockquote>
+</details>
+
+<details>
+<summary><b>Sport Gloves</b></summary>
+<blockquote>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
+| :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
+
+</blockquote>
+</details>
+
+<details>
+<summary><b>T Default Gloves</b></summary>
+<blockquote>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 1</b></sub> |
+| :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 2</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skin 3</b></sub> |
+
+</blockquote>
+</details>
+
+</blockquote>
 </details>
 
 </blockquote>
