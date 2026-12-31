@@ -1,63 +1,64 @@
 <div align="center">
 
-🌐 **Idioma:** [English](README.md) | **Español**
+🌐 **Language:** **English** | [Español](README.es.md)
 
-# 🎨 Paquete de CS:GO para BloxStrike
+# 🎨 CS:GO Pack for BloxStrike
 
-**Paquete de configuración y sonidos listo para arrastrar y soltar en Fleasion — cambia sonidos de armas, skins y cielos en Roblox BloxStrike.**
+**A drag-and-drop config & sound pack for Fleasion — swap weapon sounds, skins, and skyboxes in Roblox BloxStrike.**
 
-![Hecho para Fleasion](https://shields.io)
-![Juego BloxStrike](https://shields.io)
-![Plataforma Windows y macOS](https://shields.io)
+![Made for Fleasion](https://shields.io)
+![Game BloxStrike](https://shields.io)
+![Platform Windows & macOS](https://shields.io)
 
 </div>
 
 ---
 
-## 📦 Novedades incluidas
-* **Audio:** Efectos de sonido de armas y muerte de *Counter-Strike: Global Offensive* (CS:GO).
-* **Entorno:** Nuevas texturas de cielos (skyboxes) personalizadas.
-* **Armamento:** Apariencias (skins) para todos los rifles, pistolas y una selección de cuchillos.
-* **Compatibilidad:** Disponible para **Windows** y **macOS**.
-* **Requisitos:** Uso exclusivo mediante **Fleasion** (no funciona sin esta herramienta).
+## 📦 What's Included
+* **Audio:** *Counter-Strike: Global Offensive* (CS:GO) weapon and death sound effects.
+* **Environment:** Custom skybox textures.
+* **Weaponry:** Skins for all rifles, pistols, and a selection of knives.
+* **Compatibility:** Available for both **Windows** and **macOS**.
+* **Requirements:** Exclusively compatible with **Fleasion** (cannot be used without it).
 
 ---
 
-## 🔫 Skins de Armas y Vistas Previas
+## 🔫 Weapon Skins & Previews
 
-Haz clic en una categoría para desplegarla y ver las skins incluidas.
+Click a category below to expand it and preview the included skins.
 
 <details>
 <summary><b>🔫 Rifles</b></summary>
 <br>
 
-| <img src="LINK_IMAGEN_1" width="140"><br><sub><b>Skin de Rifle 1</b></sub> | <img src="LINK_IMAGEN_2" width="140"><br><sub><b>Skin de Rifle 2</b></sub> | <img src="LINK_IMAGEN_3" width="140"><br><sub><b>Skin de Rifle 3</b></sub> |
+| <img src="LINK_IMAGEN_1" width="140"><br><sub><b>Rifle Skin 1</b></sub> | <img src="LINK_IMAGEN_2" width="140"><br><sub><b>Rifle Skin 2</b></sub> | <img src="LINK_IMAGEN_3" width="140"><br><sub><b>Rifle Skin 3</b></sub> |
 | :---: | :---: | :---: |
 
 </details>
 
 <details>
-<summary><b>🔫 Pistolas</b></summary>
+<summary><b>🔫 Pistols</b></summary>
 <br>
 
-| <img src="LINK_IMAGEN_4" width="140"><br><sub><b>Skin de Pistola 1</b></sub> | <img src="LINK_IMAGEN_5" width="140"><br><sub><b>Skin de Pistola 2</b></sub> |
+| <img src="LINK_IMAGEN_4" width="140"><br><sub><b>Pistol Skin 1</b></sub> | <img src="LINK_IMAGEN_5" width="140"><br><sub><b>Pistol Skin 2</b></sub> |
 | :---: | :---: |
 
 </details>
 
 <details>
-<summary><b>🔪 Cuchillos</b></summary>
+<summary><b>🔪 Knives</b></summary>
 <br>
 
-| <img src="LINK_IMAGEN_6" width="140"><br><sub><b>Skin de Cuchillo 1</b></sub> | <img src="LINK_IMAGEN_7" width="140"><br><sub><b>Skin de Cuchillo 2</b></sub> |
+| <img src="LINK_IMAGEN_6" width="140"><br><sub><b>Knife Skin 1</b></sub> | <img src="LINK_IMAGEN_7" width="140"><br><sub><b>Knife Skin 2</b></sub> |
 | :---: | :---: |
 
 </details>
 
 ---
 
-## 📥 Descarga
-Obtén la última versión desde la sección **[Releases](../../releases)** en el menú derecho de esta página.
+## 📥 Download
+Get the latest version from the **[Releases](../../releases)** section on the right side of this page.
+
 
 | :---: | :---: |
 | [Ver Config](LINK_AL_ARCHIVO_6) | [Ver Config](LINK_AL_ARCHIVO_7) |
