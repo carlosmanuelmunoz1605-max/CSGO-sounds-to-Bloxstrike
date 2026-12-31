@@ -1,3 +1,32 @@
+<div align="center">
+
+🌐 **Language:** **English** | [Español](README.es.md)
+
+# 🎨 CS:GO Pack for BloxStrike
+
+**A complete CS:GO modpack for Roblox BloxStrike — includes weapon & death sounds, custom skyboxes, and skins for all rifles, pistols, and selected knives.**
+
+![Made for Fleasion](https://shields.io)
+![Game BloxStrike](https://shields.io)
+![Platform Windows & macOS](https://shields.io)
+
+</div>
+
+---
+
+## 📦 Pack Overview
+* **Game:** Exclusively designed for **BloxStrike** (Roblox).
+* **Audio:** Full *Counter-Strike: Global Offensive* (CS:GO) weapon and death sound effects.
+* **Environment:** Custom skyboxes.
+* **Weaponry:** Skins included for all rifles, all pistols, and selected knives.
+* **Requirements:** Requires **Fleasion** on **Windows** or **macOS** (will not work without it).
+
+---
+
+## 🔫 Showcase: Rifles, Pistols, Knives & Skyboxes
+
+Click any category below to expand and view the included weapons, skins, and skyboxes.
+
 <details>
 <summary><b>🔫 Rifles (All Rifles Included)</b></summary>
 <blockquote>
@@ -96,10 +125,41 @@
 </blockquote>
 </details>
 
+<details>
+<summary><b>🔫 Pistols (All Pistols Included)</b></summary>
+<br>
 
-
-
-| :---: | :---: |
-| [Ver Config](LINK_AL_ARCHIVO_6) | [Ver Config](LINK_AL_ARCHIVO_7) |
+| <img src="LINK_IMG" width="240"><br><sub><b>Pistol 1</b></sub> | <img src="LINK_IMG" width="240"><br><sub><b>Pistol 2</b></sub> | <img src="LINK_IMG" width="240"><br><sub><b>Pistol 3</b></sub> |
+| :---: | :---: | :---: |
+| <img src="LINK_IMG" width="240"><br><sub><b>Pistol 4</b></sub> | <img src="LINK_IMG" width="240"><br><sub><b>Pistol 5</b></sub> | <img src="LINK_IMG" width="240"><br><sub><b>Pistol 6</b></sub> |
+| <img src="LINK_IMG" width="240"><br><sub><b>Pistol 7</b></sub> | <img src="LINK_IMG" width="240"><br><sub><b>Pistol 8</b></sub> | <img src="LINK_IMG" width="240"><br><sub><b>Pistol 9</b></sub> |
 
 </details>
+
+<details>
+<summary><b>🔪 Knives (Selected Knives)</b></summary>
+<br>
+
+| <img src="LINK_IMG" width="240"><br><sub><b>Knife 1</b></sub> | <img src="LINK_IMG" width="240"><br><sub><b>Knife 2</b></sub> | <img src="LINK_IMG" width="240"><br><sub><b>Knife 3</b></sub> |
+| :---: | :---: | :---: |
+| <img src="LINK_IMG" width="240"><br><sub><b>Knife 4</b></sub> | <img src="LINK_IMG" width="240"><br><sub><b>Knife 5</b></sub> | <img src="LINK_IMG" width="240"><br><sub><b>Knife 6</b></sub> |
+| <img src="LINK_IMG" width="240"><br><sub><b>Knife 7</b></sub> | <img src="LINK_IMG" width="240"><br><sub><b>Knife 8</b></sub> | <img src="LINK_IMG" width="240"><br><sub><b>Knife 9</b></sub> |
+
+</details>
+
+<details>
+<summary><b>🌌 Custom Skyboxes</b></summary>
+<br>
+
+| <img src="LINK_IMG" width="240"><br><sub><b>Skybox 1</b></sub> | <img src="LINK_IMG" width="240"><br><sub><b>Skybox 2</b></sub> | <img src="LINK_IMG" width="240"><br><sub><b>Skybox 3</b></sub> |
+| :---: | :---: | :---: |
+| <img src="LINK_IMG" width="240"><br><sub><b>Skybox 4</b></sub> | <img src="LINK_IMG" width="240"><br><sub><b>Skybox 5</b></sub> | <img src="LINK_IMG" width="240"><br><sub><b>Skybox 6</b></sub> |
+| <img src="LINK_IMG" width="240"><br><sub><b>Skybox 7</b></sub> | <img src="LINK_IMG" width="240"><br><sub><b>Skybox 8</b></sub> | <img src="LINK_IMG" width="240"><br><sub><b>Skybox 9</b></sub> |
+
+</details>
+
+---
+
+## 📥 Download
+Download the latest pack from the **[Releases](../../releases)** tab on the right side of this repository.
+
