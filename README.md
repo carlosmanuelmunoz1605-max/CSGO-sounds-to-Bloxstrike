@@ -6,9 +6,9 @@
 
 **A complete CS:GO modpack for Roblox BloxStrike — includes weapon & death sounds, custom skyboxes, and skins for rifles, pistols, SMGs, heavy weapons, knives, and gloves.**
 
-![Made for Fleasion](https://shields.io)
-![Game BloxStrike](https://shields.io)
-![Platform Windows & macOS](https://shields.io)
+![Made for Fleasion](https://img.shields.io/badge/made%20for-Fleasion-6f42c1)
+![Game BloxStrike](https://img.shields.io/badge/game-BloxStrike-0969da)
+![Platform Windows & macOS](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-2ea44f)
 
 </div>
 
@@ -170,58 +170,240 @@ Click any category below to expand and view the included items.
 </details>
 
 <details>
-<summary><b>🔫 Pistols</b></summary>
+<summary><b>🔫 Pistols (All Pistols Included)</b></summary>
+<blockquote>
+
+<details>
+<summary><b>Desert Eagle</b></summary>
 <br>
 
-| <img src="LINK_IMG" width="100%"><br><sub><b>Pistol 1</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Desert Eagle</b></sub> |
 | :---: |
-| <img src="LINK_IMG" width="100%"><br><sub><b>Pistol 2</b></sub> |
-| <img src="LINK_IMG" width="100%"><br><sub><b>Pistol 3</b></sub> |
 
+</details>
+
+<details>
+<summary><b>Dual Berettas</b></summary>
+<br>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Dual Berettas</b></sub> |
+| :---: |
+
+</details>
+
+<details>
+<summary><b>Five-SeveN</b></summary>
+<br>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Five-SeveN</b></sub> |
+| :---: |
+
+</details>
+
+<details>
+<summary><b>Glock-18</b></summary>
+<br>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Glock-18</b></sub> |
+| :---: |
+
+</details>
+
+<details>
+<summary><b>P250</b></summary>
+<br>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>P250</b></sub> |
+| :---: |
+
+</details>
+
+<details>
+<summary><b>R8 Revolver</b></summary>
+<br>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>R8 Revolver</b></sub> |
+| :---: |
+
+</details>
+
+<details>
+<summary><b>Tec-9</b></summary>
+<br>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Tec-9</b></sub> |
+| :---: |
+
+</details>
+
+<details>
+<summary><b>USP-S</b></summary>
+<br>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>USP-S</b></sub> |
+| :---: |
+
+</details>
+
+</blockquote>
 </details>
 
 <details>
 <summary><b>⚡ SMGs</b></summary>
+<blockquote>
+
+<details>
+<summary><b>MAC-10</b></summary>
 <br>
 
-| <img src="LINK_IMG" width="100%"><br><sub><b>SMG 1</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>MAC-10</b></sub> |
 | :---: |
-| <img src="LINK_IMG" width="100%"><br><sub><b>SMG 2</b></sub> |
-| <img src="LINK_IMG" width="100%"><br><sub><b>SMG 3</b></sub> |
 
+</details>
+
+<details>
+<summary><b>MP9</b></summary>
+<br>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>MP9</b></sub> |
+| :---: |
+
+</details>
+
+<details>
+<summary><b>P90</b></summary>
+<br>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>P90</b></sub> |
+| :---: |
+
+</details>
+
+</blockquote>
 </details>
 
 <details>
 <summary><b>💥 Heavy</b></summary>
+<blockquote>
+
+<details>
+<summary><b>MAG-7</b></summary>
 <br>
 
-| <img src="LINK_IMG" width="100%"><br><sub><b>Heavy 1</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>MAG-7</b></sub> |
 | :---: |
-| <img src="LINK_IMG" width="100%"><br><sub><b>Heavy 2</b></sub> |
-| <img src="LINK_IMG" width="100%"><br><sub><b>Heavy 3</b></sub> |
 
 </details>
 
 <details>
-<summary><b>🔪 Knives</b></summary>
+<summary><b>Negev</b></summary>
 <br>
 
-| <img src="LINK_IMG" width="100%"><br><sub><b>Knife 1</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Negev</b></sub> |
 | :---: |
-| <img src="LINK_IMG" width="100%"><br><sub><b>Knife 2</b></sub> |
-| <img src="LINK_IMG" width="100%"><br><sub><b>Knife 3</b></sub> |
 
 </details>
 
 <details>
-<summary><b>🧤 Gloves</b></summary>
+<summary><b>Nova</b></summary>
 <br>
 
-| <img src="LINK_IMG" width="100%"><br><sub><b>Gloves 1</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Nova</b></sub> |
 | :---: |
-| <img src="LINK_IMG" width="100%"><br><sub><b>Gloves 2</b></sub> |
-| <img src="LINK_IMG" width="100%"><br><sub><b>Gloves 3</b></sub> |
 
+</details>
+
+<details>
+<summary><b>Sawed-Off</b></summary>
+<br>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Sawed-Off</b></sub> |
+| :---: |
+
+</details>
+
+<details>
+<summary><b>XM1014</b></summary>
+<br>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>XM1014</b></sub> |
+| :---: |
+
+</details>
+
+</blockquote>
+</details>
+
+<details>
+<summary><b>🔪 Knives (CT & T)</b></summary>
+<blockquote>
+
+<details>
+<summary><b>🛡️ Counter-Terrorist (CT)</b></summary>
+<br>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Gut Knife</b></sub> |
+| :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Karambit</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>M9 Bayonet</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skeleton Knife</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Butterfly Knife</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Flip Knife</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Stiletto Knife</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Kukri Knife</b></sub> |
+
+</details>
+
+<details>
+<summary><b>💣 Terrorist (T)</b></summary>
+<br>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Gut Knife</b></sub> |
+| :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Karambit</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>M9 Bayonet</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Skeleton Knife</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Butterfly Knife</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Flip Knife</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Stiletto Knife</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Kukri Knife</b></sub> |
+
+</details>
+
+</blockquote>
+</details>
+
+<details>
+<summary><b>🧤 Gloves (CT & T)</b></summary>
+<blockquote>
+
+<details>
+<summary><b>🛡️ CT Gloves</b></summary>
+<br>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Driver Gloves</b></sub> |
+| :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Hand Wraps</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Operator Gloves</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Sport Gloves</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>CT Default Gloves</b></sub> |
+
+</details>
+
+<details>
+<summary><b>💣 T Gloves</b></summary>
+<br>
+
+| <img src="LINK_IMG" width="100%"><br><sub><b>Driver Gloves</b></sub> |
+| :---: |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Hand Wraps</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Operator Gloves</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>Sport Gloves</b></sub> |
+| <img src="LINK_IMG" width="100%"><br><sub><b>T Default Gloves</b></sub> |
+
+</details>
+
+</blockquote>
 </details>
 
 <details>
@@ -239,4 +421,5 @@ Click any category below to expand and view the included items.
 
 ## 📥 Download
 Download the latest pack from the **[Releases](../../releases)** tab on the right side of this repository.
+
 
