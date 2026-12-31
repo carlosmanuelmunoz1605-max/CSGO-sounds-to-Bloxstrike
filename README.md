@@ -4,7 +4,7 @@
 
 # 🎨 CS:GO Pack for BloxStrike
 
-**A drag-and-drop config & sound pack for Fleasion — swap weapon sounds, skins, and skyboxes in Roblox BloxStrike.**
+**A complete CS:GO modpack for Roblox BloxStrike — includes weapon & death sounds, custom skyboxes, and skins for all rifles, pistols, and selected knives.**
 
 ![Made for Fleasion](https://shields.io)
 ![Game BloxStrike](https://shields.io)
@@ -14,42 +14,53 @@
 
 ---
 
-## 📦 What's Included
-* **Audio:** *Counter-Strike: Global Offensive* (CS:GO) weapon and death sound effects.
-* **Environment:** Custom skybox textures.
-* **Weaponry:** Skins for all rifles, pistols, and a selection of knives.
-* **Compatibility:** Available for both **Windows** and **macOS**.
-* **Requirements:** Exclusively compatible with **Fleasion** (cannot be used without it).
+## 📦 Pack Overview
+* **Game:** Exclusively designed for **BloxStrike** (Roblox).
+* **Audio:** Full *Counter-Strike: Global Offensive* (CS:GO) weapon and death sound effects.
+* **Environment:** Custom skyboxes.
+* **Weaponry:** Skins included for all rifles, all pistols, and selected knives.
+* **Requirements:** Requires **Fleasion** on **Windows** or **macOS** (will not work without it).
 
 ---
 
-## 🔫 Weapon Skins & Previews
+## 🔫 Showcase: Rifles, Pistols, Knives & Skyboxes
 
-Click a category below to expand it and preview the included skins.
+Click any category below to expand and view the included skins and skyboxes.
 
 <details>
-<summary><b>🔫 Rifles</b></summary>
+<summary><b>🔫 Rifles (All Rifles Included)</b></summary>
 <br>
 
-| <img src="LINK_IMAGEN_1" width="140"><br><sub><b>Rifle Skin 1</b></sub> | <img src="LINK_IMAGEN_2" width="140"><br><sub><b>Rifle Skin 2</b></sub> | <img src="LINK_IMAGEN_3" width="140"><br><sub><b>Rifle Skin 3</b></sub> |
+| <img src="LINK_IMAGEN_RIFLE_1" width="150"><br><sub><b>Rifle 1</b></sub> | <img src="LINK_IMAGEN_RIFLE_2" width="150"><br><sub><b>Rifle 2</b></sub> | <img src="LINK_IMAGEN_RIFLE_3" width="150"><br><sub><b>Rifle 3</b></sub> |
+| :---: | :---: | :---: |
+| <img src="LINK_IMAGEN_RIFLE_4" width="150"><br><sub><b>Rifle 4</b></sub> | <img src="LINK_IMAGEN_RIFLE_5" width="150"><br><sub><b>Rifle 5</b></sub> | <img src="LINK_IMAGEN_RIFLE_6" width="150"><br><sub><b>Rifle 6</b></sub> |
+
+</details>
+
+<details>
+<summary><b>🔫 Pistols (All Pistols Included)</b></summary>
+<br>
+
+| <img src="LINK_IMAGEN_PISTOLA_1" width="150"><br><sub><b>Pistol 1</b></sub> | <img src="LINK_IMAGEN_PISTOLA_2" width="150"><br><sub><b>Pistol 2</b></sub> | <img src="LINK_IMAGEN_PISTOLA_3" width="150"><br><sub><b>Pistol 3</b></sub> |
+| :---: | :---: | :---: |
+| <img src="LINK_IMAGEN_PISTOLA_4" width="150"><br><sub><b>Pistol 4</b></sub> | <img src="LINK_IMAGEN_PISTOLA_5" width="150"><br><sub><b>Pistol 5</b></sub> | <img src="LINK_IMAGEN_PISTOLA_6" width="150"><br><sub><b>Pistol 6</b></sub> |
+
+</details>
+
+<details>
+<summary><b>🔪 Knives (Selected Knives)</b></summary>
+<br>
+
+| <img src="LINK_IMAGEN_CUCHILLO_1" width="150"><br><sub><b>Knife 1</b></sub> | <img src="LINK_IMAGEN_CUCHILLO_2" width="150"><br><sub><b>Knife 2</b></sub> | <img src="LINK_IMAGEN_CUCHILLO_3" width="150"><br><sub><b>Knife 3</b></sub> |
 | :---: | :---: | :---: |
 
 </details>
 
 <details>
-<summary><b>🔫 Pistols</b></summary>
+<summary><b>🌌 Custom Skyboxes</b></summary>
 <br>
 
-| <img src="LINK_IMAGEN_4" width="140"><br><sub><b>Pistol Skin 1</b></sub> | <img src="LINK_IMAGEN_5" width="140"><br><sub><b>Pistol Skin 2</b></sub> |
-| :---: | :---: |
-
-</details>
-
-<details>
-<summary><b>🔪 Knives</b></summary>
-<br>
-
-| <img src="LINK_IMAGEN_6" width="140"><br><sub><b>Knife Skin 1</b></sub> | <img src="LINK_IMAGEN_7" width="140"><br><sub><b>Knife Skin 2</b></sub> |
+| <img src="LINK_IMAGEN_CIELO_1" width="150"><br><sub><b>Skybox 1</b></sub> | <img src="LINK_IMAGEN_CIELO_2" width="150"><br><sub><b>Skybox 2</b></sub> |
 | :---: | :---: |
 
 </details>
@@ -57,7 +68,8 @@ Click a category below to expand it and preview the included skins.
 ---
 
 ## 📥 Download
-Get the latest version from the **[Releases](../../releases)** section on the right side of this page.
+Download the latest pack from the **[Releases](../../releases)** tab on the right side of this repository.
+
 
 
 | :---: | :---: |
