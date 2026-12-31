@@ -28,7 +28,7 @@
 Click any category below to expand and view the included weapons, skins, and skyboxes.
 
 <details>
-<summary><b>🔫 Rifles (All Rifles Included)</b></summary>
+<summary><b>🪖 Rifles (All Rifles Included)</b></summary>
 <blockquote>
 
 <details>
