@@ -578,10 +578,10 @@ Click any category below to expand and view the included weapons and skins.
 
 | | | |
 | :---: | :---: | :---: |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Cardinal</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Cardinal Weave</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Cobra</b></sub> |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Gator</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Leopard</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Midnight Weave</b></sub> |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Nomad</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Snow Leopard</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Tartan</b></sub> |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Tuxedo</b></sub> |  |  |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Cardinal</b></sub> | <img src="photos%20skins/1%20CardinalWeave_101623638654811.png" width="240"><br><sub><b>Cardinal Weave</b></sub> | <img src="photos%20skins/1%20Cobra_79626453635327.png" width="240"><br><sub><b>Cobra</b></sub> |
+| <img src="photos%20skins/1%20Gator_100906379437261.png" width="240"><br><sub><b>Gator</b></sub> | <img src="photos%20skins/1%20Leopard_133362686135410.png" width="240"><br><sub><b>Leopard</b></sub> | <img src="photos%20skins/1%20MidnightWeave_79682883857169.png" width="240"><br><sub><b>Midnight Weave</b></sub> |
+| <img src="photos%20skins/1%20Nomad_74064691716201.png" width="240"><br><sub><b>Nomad</b></sub> | <img src="photos%20skins/1%20SnowLeopard_133957542310311.png" width="240"><br><sub><b>Snow Leopard</b></sub> | <img src="photos%20skins/1%20Tartan_87090405850366.png" width="240"><br><sub><b>Tartan</b></sub> |
+| <img src="photos%20skins/1%20Tuxedo_131023745601676.png" width="240"><br><sub><b>Tuxedo</b></sub> |  |  |
 
 </details>
 
@@ -590,10 +590,10 @@ Click any category below to expand and view the included weapons and skins.
 
 | | | |
 | :---: | :---: | :---: |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Aztec</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Bandage</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Camouflage</b></sub> |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Carpet</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Checkers</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Crime Scene</b></sub> |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Hunter</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Meander</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Snakeskin</b></sub> |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Taped</b></sub> |  |  |
+| <img src="photos%20skins/1%20Aztec_90350865435356.png" width="240"><br><sub><b>Aztec</b></sub> | <img src="photos%20skins/1%20Bandage_102250051983579.png" width="240"><br><sub><b>Bandage</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Camouflage</b></sub> |
+| <img src="photos%20skins/1%20Carpet_116465088725763.png" width="240"><br><sub><b>Carpet</b></sub> | <img src="photos%20skins/1%20Checkers_70918561887392.png" width="240"><br><sub><b>Checkers</b></sub> | <img src="photos%20skins/1%20CrimeScene_103301070341086.png" width="240"><br><sub><b>Crime Scene</b></sub> |
+| <img src="photos%20skins/1%20Hunter_121877212650460.png" width="240"><br><sub><b>Hunter</b></sub> | <img src="photos%20skins/1%20Meander_78613308215975.png" width="240"><br><sub><b>Meander</b></sub> | <img src="photos%20skins/1%20Snakeskin_110189976157643.png" width="240"><br><sub><b>Snakeskin</b></sub> |
+| <img src="photos%20skins/1%20Taped_128091165481921.png" width="240"><br><sub><b>Taped</b></sub> |  |  |
 
 </details>
 
@@ -602,9 +602,9 @@ Click any category below to expand and view the included weapons and skins.
 
 | | | |
 | :---: | :---: | :---: |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Agent</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Amber Fade</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Black Widow</b></sub> |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Bumblebee</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Emerald Widow</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Fade</b></sub> |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Hellwire</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Hunter</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Reinforced</b></sub> |
+| <img src="photos%20skins/1%20Agent_72181517504912.png" width="240"><br><sub><b>Agent</b></sub> | <img src="photos%20skins/1%20AmberFade_91028038958284.png" width="240"><br><sub><b>Amber Fade</b></sub> | <img src="photos%20skins/1%20Black%20Widow_84048948308515.png" width="240"><br><sub><b>Black Widow</b></sub> |
+| <img src="photos%20skins/1%20BumbleBee_116732891350636.png" width="240"><br><sub><b>Bumblebee</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Emerald Widow</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Fade</b></sub> |
+| <img src="photos%20skins/1%20HellWire_79263996275288.png" width="240"><br><sub><b>Hellwire</b></sub> | <img src="photos%20skins/1%20Hunter_121877212650460.png" width="240"><br><sub><b>Hunter</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Reinforced</b></sub> |
 | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Smoke</b></sub> |  |  |
 
 </details>
@@ -614,10 +614,10 @@ Click any category below to expand and view the included weapons and skins.
 
 | | | |
 | :---: | :---: | :---: |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Blackout</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Bumblebee</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Dune</b></sub> |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Freshmint</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Hunter</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Imperial</b></sub> |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Labyrinth</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Malibu</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Racer</b></sub> |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>The Ambassador</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Tidal</b></sub> |  |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Blackout</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Bumblebee</b></sub> | <img src="photos%20skins/1%20Dune_99569571925114.png" width="240"><br><sub><b>Dune</b></sub> |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Freshmint</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Hunter</b></sub> | <img src="photos%20skins/1%20Imperial_75665163318076.png" width="240"><br><sub><b>Imperial</b></sub> |
+| <img src="photos%20skins/1%20Labryinth_109212398466944.png" width="240"><br><sub><b>Labyrinth</b></sub> | <img src="photos%20skins/1%20Malibu_101305569158677.png" width="240"><br><sub><b>Malibu</b></sub> | <img src="photos%20skins/1%20Racer_114643071471160.png" width="240"><br><sub><b>Racer</b></sub> |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>The Ambassador</b></sub> | <img src="photos%20skins/1%20Tidal_79809682082551.png" width="240"><br><sub><b>Tidal</b></sub> |  |
 
 </details>
 
@@ -635,10 +635,10 @@ Click any category below to expand and view the included weapons and skins.
 
 | | | |
 | :---: | :---: | :---: |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Cardinal</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Cardinal Weave</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Cobra</b></sub> |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Gator</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Leopard</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Midnight Weave</b></sub> |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Nomad</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Snow Leopard</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Tartan</b></sub> |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Tuxedo</b></sub> |  |  |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Cardinal</b></sub> | <img src="photos%20skins/1%20CardinalWeave_101623638654811.png" width="240"><br><sub><b>Cardinal Weave</b></sub> | <img src="photos%20skins/1%20Cobra_79626453635327.png" width="240"><br><sub><b>Cobra</b></sub> |
+| <img src="photos%20skins/1%20Gator_100906379437261.png" width="240"><br><sub><b>Gator</b></sub> | <img src="photos%20skins/1%20Leopard_133362686135410.png" width="240"><br><sub><b>Leopard</b></sub> | <img src="photos%20skins/1%20MidnightWeave_79682883857169.png" width="240"><br><sub><b>Midnight Weave</b></sub> |
+| <img src="photos%20skins/1%20Nomad_74064691716201.png" width="240"><br><sub><b>Nomad</b></sub> | <img src="photos%20skins/1%20SnowLeopard_133957542310311.png" width="240"><br><sub><b>Snow Leopard</b></sub> | <img src="photos%20skins/1%20Tartan_87090405850366.png" width="240"><br><sub><b>Tartan</b></sub> |
+| <img src="photos%20skins/1%20Tuxedo_131023745601676.png" width="240"><br><sub><b>Tuxedo</b></sub> |  |  |
 
 </details>
 
@@ -647,10 +647,10 @@ Click any category below to expand and view the included weapons and skins.
 
 | | | |
 | :---: | :---: | :---: |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Aztec</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Bandage</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Camouflage</b></sub> |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Carpet</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Checkers</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Crime Scene</b></sub> |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Hunter</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Meander</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Snakeskin</b></sub> |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Taped</b></sub> |  |  |
+| <img src="photos%20skins/1%20Aztec_90350865435356.png" width="240"><br><sub><b>Aztec</b></sub> | <img src="photos%20skins/1%20Bandage_102250051983579.png" width="240"><br><sub><b>Bandage</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Camouflage</b></sub> |
+| <img src="photos%20skins/1%20Carpet_116465088725763.png" width="240"><br><sub><b>Carpet</b></sub> | <img src="photos%20skins/1%20Checkers_70918561887392.png" width="240"><br><sub><b>Checkers</b></sub> | <img src="photos%20skins/1%20CrimeScene_103301070341086.png" width="240"><br><sub><b>Crime Scene</b></sub> |
+| <img src="photos%20skins/1%20Hunter_121877212650460.png" width="240"><br><sub><b>Hunter</b></sub> | <img src="photos%20skins/1%20Meander_78613308215975.png" width="240"><br><sub><b>Meander</b></sub> | <img src="photos%20skins/1%20Snakeskin_110189976157643.png" width="240"><br><sub><b>Snakeskin</b></sub> |
+| <img src="photos%20skins/1%20Taped_128091165481921.png" width="240"><br><sub><b>Taped</b></sub> |  |  |
 
 </details>
 
@@ -659,9 +659,9 @@ Click any category below to expand and view the included weapons and skins.
 
 | | | |
 | :---: | :---: | :---: |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Agent</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Amber Fade</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Black Widow</b></sub> |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Bumblebee</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Emerald Widow</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Fade</b></sub> |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Hellwire</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Hunter</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Reinforced</b></sub> |
+| <img src="photos%20skins/1%20Agent_72181517504912.png" width="240"><br><sub><b>Agent</b></sub> | <img src="photos%20skins/1%20AmberFade_91028038958284.png" width="240"><br><sub><b>Amber Fade</b></sub> | <img src="photos%20skins/1%20Black%20Widow_84048948308515.png" width="240"><br><sub><b>Black Widow</b></sub> |
+| <img src="photos%20skins/1%20BumbleBee_116732891350636.png" width="240"><br><sub><b>Bumblebee</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Emerald Widow</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Fade</b></sub> |
+| <img src="photos%20skins/1%20HellWire_79263996275288.png" width="240"><br><sub><b>Hellwire</b></sub> | <img src="photos%20skins/1%20Hunter_121877212650460.png" width="240"><br><sub><b>Hunter</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Reinforced</b></sub> |
 | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Smoke</b></sub> |  |  |
 
 </details>
@@ -671,11 +671,11 @@ Click any category below to expand and view the included weapons and skins.
 
 | | | |
 | :---: | :---: | :---: |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Blackout</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Bumblebee</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Dune</b></sub> |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Freshmint</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Hunter</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Imperial</b></sub> |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Kimura</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Labyrinth</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Malibu</b></sub> |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Racer</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>SILVER SPORTS</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>The Ambassador</b></sub> |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Tidal</b></sub> |  |  |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Blackout</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Bumblebee</b></sub> | <img src="photos%20skins/1%20Dune_99569571925114.png" width="240"><br><sub><b>Dune</b></sub> |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Freshmint</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Hunter</b></sub> | <img src="photos%20skins/1%20Imperial_75665163318076.png" width="240"><br><sub><b>Imperial</b></sub> |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Kimura</b></sub> | <img src="photos%20skins/1%20Labryinth_109212398466944.png" width="240"><br><sub><b>Labyrinth</b></sub> | <img src="photos%20skins/1%20Malibu_101305569158677.png" width="240"><br><sub><b>Malibu</b></sub> |
+| <img src="photos%20skins/1%20Racer_114643071471160.png" width="240"><br><sub><b>Racer</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>SILVER SPORTS</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>The Ambassador</b></sub> |
+| <img src="photos%20skins/1%20Tidal_79809682082551.png" width="240"><br><sub><b>Tidal</b></sub> |  |  |
 
 </details>
 
