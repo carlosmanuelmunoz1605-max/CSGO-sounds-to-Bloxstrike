@@ -557,58 +557,57 @@ Click any category below to expand and view the included weapons and skins.
 </details>
 
 <details>
-<summary><b>🧤 Gloves (CT & T)</b></summary>
+<summary><b>Gloves</b> (8 skins)</summary>
 
 <blockquote>
 
 <details>
-<summary><b>🛡️ CT Gloves</b></summary>
+<summary><b>CT</b></summary>
 
 <blockquote>
 
 <details>
-<summary><b>Driver Gloves</b> </summary>
+<summary><b>Driver Gloves (Model missing)</b> (1 skins)</summary>
 
+<table>
+  <tr>
+    <td align="center" width="240"><br><b>All Skins (by wear)</b><br><sub>(Driver Gloves (Model missing))</sub></td>
+  </tr>
+</table>
 
-
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 1</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 2</b></sub> |  |
-| :---: | :---: | :---: |
 </details>
 
 <details>
-<summary><b>Hand Wraps</b> </summary>
+<summary><b>Hand Wraps (COMPLETE)</b> (1 skins)</summary>
 
+<table>
+  <tr>
+    <td align="center" width="240"><br><b>All Skins (by wear)</b><br><sub>(Hand Wraps (COMPLETE))</sub></td>
+  </tr>
+</table>
 
-
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 1</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 2</b></sub> |  |
-| :---: | :---: | :---: |
 </details>
 
 <details>
-<summary><b>Operator Gloves</b> </summary>
+<summary><b>Operator Gloves (COMPLETE)</b> (1 skins)</summary>
 
+<table>
+  <tr>
+    <td align="center" width="240"><br><b>All Skins (by wear)</b><br><sub>(Operator Gloves (COMPLETE))</sub></td>
+  </tr>
+</table>
 
-
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 1</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 2</b></sub> |  |
-| :---: | :---: | :---: |
 </details>
 
 <details>
-<summary><b>Sport Gloves</b> </summary>
+<summary><b>Sport Gloves (COMPLETE)</b> (1 skins)</summary>
 
+<table>
+  <tr>
+    <td align="center" width="240"><br><b>All Skins (by wear)</b><br><sub>(Sport Gloves (COMPLETE))</sub></td>
+  </tr>
+</table>
 
-
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 1</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 2</b></sub> |  |
-| :---: | :---: | :---: |
-</details>
-
-<details>
-<summary><b>CT Default Gloves</b> </summary>
-
-
-
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 1</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 2</b></sub> |  |
-| :---: | :---: | :---: |
 </details>
 
 </blockquote>
@@ -616,53 +615,52 @@ Click any category below to expand and view the included weapons and skins.
 </details>
 
 <details>
-<summary><b>💣 T Gloves</b></summary>
+<summary><b>T</b></summary>
 
 <blockquote>
 
 <details>
-<summary><b>Driver Gloves</b> </summary>
+<summary><b>Driver Gloves (TODO)</b> (1 skins)</summary>
 
+<table>
+  <tr>
+    <td align="center" width="240"><br><b>All Skins (by wear)</b><br><sub>(Driver Gloves (TODO))</sub></td>
+  </tr>
+</table>
 
-
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 1</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 2</b></sub> |  |
-| :---: | :---: | :---: |
 </details>
 
 <details>
-<summary><b>Hand Wraps</b> </summary>
+<summary><b>Hand Wraps (WEIRD TEXTURE)</b> (1 skins)</summary>
 
+<table>
+  <tr>
+    <td align="center" width="240"><br><b>All Skins (by wear)</b><br><sub>(Hand Wraps (WEIRD TEXTURE))</sub></td>
+  </tr>
+</table>
 
-
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 1</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 2</b></sub> |  |
-| :---: | :---: | :---: |
 </details>
 
 <details>
-<summary><b>Operator Gloves</b> </summary>
+<summary><b>Operator Gloves (COMPLETE)</b> (1 skins)</summary>
 
+<table>
+  <tr>
+    <td align="center" width="240"><br><b>All Skins (by wear)</b><br><sub>(Operator Gloves (COMPLETE))</sub></td>
+  </tr>
+</table>
 
-
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 1</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 2</b></sub> |  |
-| :---: | :---: | :---: |
 </details>
 
 <details>
-<summary><b>Sport Gloves</b> </summary>
+<summary><b>Sport Gloves (COMPLETE)</b> (1 skins)</summary>
 
+<table>
+  <tr>
+    <td align="center" width="240"><br><b>All Skins (by wear)</b><br><sub>(Sport Gloves (COMPLETE))</sub></td>
+  </tr>
+</table>
 
-
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 1</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 2</b></sub> |  |
-| :---: | :---: | :---: |
-</details>
-
-<details>
-<summary><b>T Default Gloves</b> </summary>
-
-
-
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 1</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 2</b></sub> |  |
-| :---: | :---: | :---: |
 </details>
 
 </blockquote>
