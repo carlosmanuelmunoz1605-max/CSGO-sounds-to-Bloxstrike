@@ -44,13 +44,14 @@ Click any category below to expand and view the included weapons and skins.
 </details>
 
 <details>
-<summary><b>AUG</b> (6 skins)</summary>
+<summary><b>AUG</b> (5 skins)</summary>
 
 
 
-| <img src="photos%20skins/1%20AnodizedRed_84350880711844.png" width="240"><br><sub><b>Anodized Red</b></sub> | <img src="photos%20skins/1%20Hero%20of%20Hell_130928024717602.png" width="240"><br><sub><b>Hero of Hell</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Hot Rod</b></sub> |
+| | | |
 | :---: | :---: | :---: |
-| <img src="photos%20skins/1%20Overgrowth_140091348241279.png" width="240"><br><sub><b>Overgrowth</b></sub> | <img src="photos%20skins/1%20Predator_137513500264636.png" width="240"><br><sub><b>Predator</b></sub> | <img src="photos%20skins/1%20Tension_115462193206399.png" width="240"><br><sub><b>Tension</b></sub> |
+| <img src="photos%20skins/1%20AnodizedRed_84350880711844.png" width="240"><br><sub><b>Anodized Red</b></sub> | <img src="photos%20skins/1%20Hero%20of%20Hell_130928024717602.png" width="240"><br><sub><b>Hero of Hell</b></sub> | <img src="photos%20skins/1%20Overgrowth_140091348241279.png" width="240"><br><sub><b>Overgrowth</b></sub> |
+| <img src="photos%20skins/1%20Predator_137513500264636.png" width="240"><br><sub><b>Predator</b></sub> | <img src="photos%20skins/1%20Tension_115462193206399.png" width="240"><br><sub><b>Tension</b></sub> |  |
 </details>
 
 <details>
@@ -117,14 +118,14 @@ Click any category below to expand and view the included weapons and skins.
 </details>
 
 <details>
-<summary><b>SSG 08</b> (7 skins)</summary>
+<summary><b>SSG 08</b> (6 skins)</summary>
 
 
 
-| <img src="photos%20skins/1%20DesertStrike_74118799794382.png" width="240"><br><sub><b>Desert Strike</b></sub> | <img src="photos%20skins/1%20GutterFreak_114881337046934.png" width="240"><br><sub><b>GutterFreak</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Labyrinth</b></sub> |
+| | | |
 | :---: | :---: | :---: |
-| <img src="photos%20skins/1%20Mindspill_76518146707378.png" width="240"><br><sub><b>Mindspill</b></sub> | <img src="photos%20skins/1%20Onyx_81009006872507.png" width="240"><br><sub><b>Onyx</b></sub> | <img src="photos%20skins/1%20Prototype_72746454181757.png" width="240"><br><sub><b>Prototype</b></sub> |
-| <img src="photos%20skins/1%20Racer8_72651128554373.png" width="240"><br><sub><b>Racer8</b></sub> |  |  |
+| <img src="photos%20skins/1%20DesertStrike_74118799794382.png" width="240"><br><sub><b>Desert Strike</b></sub> | <img src="photos%20skins/1%20GutterFreak_114881337046934.png" width="240"><br><sub><b>GutterFreak</b></sub> | <img src="photos%20skins/1%20Mindspill_76518146707378.png" width="240"><br><sub><b>Mindspill</b></sub> |
+| <img src="photos%20skins/1%20Onyx_81009006872507.png" width="240"><br><sub><b>Onyx</b></sub> | <img src="photos%20skins/1%20Prototype_72746454181757.png" width="240"><br><sub><b>Prototype</b></sub> | <img src="photos%20skins/1%20Racer8_72651128554373.png" width="240"><br><sub><b>Racer8</b></sub> |
 </details>
 
 </blockquote>
@@ -137,34 +138,32 @@ Click any category below to expand and view the included weapons and skins.
 <blockquote>
 
 <details>
-<summary><b>Desert Eagle</b> (14 skins)</summary>
+<summary><b>Desert Eagle</b> (6 skins)</summary>
 
 
 
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Bronze Elite</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Circuit</b></sub> | <img src="photos%20skins/1%20Freedom_139648329385254.png" width="240"><br><sub><b>Freedom</b></sub> |
+| | | |
 | :---: | :---: | :---: |
-| <img src="photos%20skins/1%20Hero%20of%20Hell_100704217101258.png" width="240"><br><sub><b>Hero of Hell</b></sub> | <img src="photos%20skins/1%20High%20Octane_94846790071504.png" width="240"><br><sub><b>High Octane</b></sub> | <img src="photos%20skins/3%20Lore_97248506057900.png" width="240"><br><sub><b>Lore</b></sub> |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Mercy</b></sub> | <img src="photos%20skins/1%20Paranoia_97054421713962.png" width="240"><br><sub><b>Paranoia</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Permafrost</b></sub> |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Punk</b></sub> | <img src="photos%20skins/1%20Racer8_116218659152633.png" width="240"><br><sub><b>Racer8</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Spectrum</b></sub> |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Turbo</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Velocity</b></sub> |  |
+| <img src="photos%20skins/1%20Freedom_139648329385254.png" width="240"><br><sub><b>Freedom</b></sub> | <img src="photos%20skins/1%20Hero%20of%20Hell_100704217101258.png" width="240"><br><sub><b>Hero of Hell</b></sub> | <img src="photos%20skins/1%20High%20Octane_94846790071504.png" width="240"><br><sub><b>High Octane</b></sub> |
+| <img src="photos%20skins/3%20Lore_97248506057900.png" width="240"><br><sub><b>Lore</b></sub> | <img src="photos%20skins/1%20Paranoia_97054421713962.png" width="240"><br><sub><b>Paranoia</b></sub> | <img src="photos%20skins/1%20Racer8_116218659152633.png" width="240"><br><sub><b>Racer8</b></sub> |
 </details>
 
 <details>
-<summary><b>Dual Berettas</b> (6 skins)</summary>
+<summary><b>Dual Berettas</b> (1 skins)</summary>
 
 
 
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Choking Hazard</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Gilded</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Inked</b></sub> |
+| | | |
 | :---: | :---: | :---: |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Overclock</b></sub> | <img src="photos%20skins/1%20Tension_115462193206399.png" width="240"><br><sub><b>Tension</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Vernal</b></sub> |
+| <img src="photos%20skins/1%20Tension_115462193206399.png" width="240"><br><sub><b>Tension</b></sub> |  |  |
 </details>
 
 <details>
-<summary><b>Five-SeveN</b> (2 skins)</summary>
+<summary><b>Five-SeveN</b> (0 skins)</summary>
 
 
 
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Control</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Icecap</b></sub> |  |
+| | | |
 | :---: | :---: | :---: |
 </details>
 
@@ -173,7 +172,7 @@ Click any category below to expand and view the included weapons and skins.
 
 
 
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 1</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 2</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 3</b></sub> |
+| | | |
 | :---: | :---: | :---: |
 </details>
 
@@ -182,7 +181,7 @@ Click any category below to expand and view the included weapons and skins.
 
 
 
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 1</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 2</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 3</b></sub> |
+| | | |
 | :---: | :---: | :---: |
 </details>
 
@@ -191,7 +190,7 @@ Click any category below to expand and view the included weapons and skins.
 
 
 
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 1</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 2</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 3</b></sub> |
+| | | |
 | :---: | :---: | :---: |
 </details>
 
@@ -200,7 +199,7 @@ Click any category below to expand and view the included weapons and skins.
 
 
 
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 1</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 2</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 3</b></sub> |
+| | | |
 | :---: | :---: | :---: |
 </details>
 
@@ -209,7 +208,7 @@ Click any category below to expand and view the included weapons and skins.
 
 
 
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 1</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 2</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 3</b></sub> |
+| | | |
 | :---: | :---: | :---: |
 </details>
 
@@ -235,7 +234,7 @@ Click any category below to expand and view the included weapons and skins.
 </details>
 
 <details>
-<summary><b>MP9</b> (11 skins)</summary>
+<summary><b>MP9</b> (10 skins)</summary>
 
 
 
@@ -244,7 +243,7 @@ Click any category below to expand and view the included weapons and skins.
 | <img src="photos%20skins/1%20AnodizedRed_100809950300989.png" width="240"><br><sub><b>Anodized Red</b></sub> | <img src="photos%20skins/1%20Canyon_99598867872286.png" width="240"><br><sub><b>Canyon</b></sub> | <img src="photos%20skins/1%20Choke%20Oil_112442261177271.png" width="240"><br><sub><b>Choke Oil</b></sub> |
 | <img src="photos%20skins/1%20Classified_75959435584717.png" width="240"><br><sub><b>Classified</b></sub> | <img src="photos%20skins/1%20Graffiti_115242436485830.png" width="240"><br><sub><b>Graffiti</b></sub> | <img src="photos%20skins/1%20Hibiki_88274865357247.png" width="240"><br><sub><b>Hibiki</b></sub> |
 | <img src="photos%20skins/1%20High%20Octane_99133552349769.png" width="240"><br><sub><b>High Octane</b></sub> | <img src="photos%20skins/1%20Paranoia_97054421713962.png" width="240"><br><sub><b>Paranoia</b></sub> | <img src="photos%20skins/1%20Patina_123681460113782.png" width="240"><br><sub><b>Patina</b></sub> |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>X-Ray</b></sub> | <img src="photos%20skins/1%20XRay_128454411389675.png" width="240"><br><sub><b>XRay</b></sub> |  |
+| <img src="photos%20skins/1%20XRay_128454411389675.png" width="240"><br><sub><b>XRay</b></sub> |  |  |
 </details>
 
 <details>
@@ -252,7 +251,7 @@ Click any category below to expand and view the included weapons and skins.
 
 
 
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 1</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 2</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 3</b></sub> |
+| | | |
 | :---: | :---: | :---: |
 </details>
 
@@ -287,15 +286,15 @@ Click any category below to expand and view the included weapons and skins.
 </details>
 
 <details>
-<summary><b>Nova</b> (9 skins)</summary>
+<summary><b>Nova</b> (7 skins)</summary>
 
 
 
 | | | |
 | :---: | :---: | :---: |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Arctic Stripe</b></sub> | <img src="photos%20skins/1%20ArcticStripe_102178151292739.png" width="240"><br><sub><b>ArcticStripe</b></sub> | <img src="photos%20skins/1%20Flutter_126400338463515.png" width="240"><br><sub><b>Flutter</b></sub> |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Half+One</b></sub> | <img src="photos%20skins/1%20Half_One_70430062045206.png" width="240"><br><sub><b>Half_One</b></sub> | <img src="photos%20skins/1%20Heat_113698208856050.png" width="240"><br><sub><b>Heat</b></sub> |
-| <img src="photos%20skins/1%20Huntsman_90684733872026.png" width="240"><br><sub><b>Huntsman</b></sub> | <img src="photos%20skins/1%20Mecha_100785277457236.png" width="240"><br><sub><b>Mecha</b></sub> | <img src="photos%20skins/1%20Slime_132890619125059.png" width="240"><br><sub><b>Slime</b></sub> |
+| <img src="photos%20skins/1%20ArcticStripe_102178151292739.png" width="240"><br><sub><b>ArcticStripe</b></sub> | <img src="photos%20skins/1%20Flutter_126400338463515.png" width="240"><br><sub><b>Flutter</b></sub> | <img src="photos%20skins/1%20Half_One_70430062045206.png" width="240"><br><sub><b>Half_One</b></sub> |
+| <img src="photos%20skins/1%20Heat_113698208856050.png" width="240"><br><sub><b>Heat</b></sub> | <img src="photos%20skins/1%20Huntsman_90684733872026.png" width="240"><br><sub><b>Huntsman</b></sub> | <img src="photos%20skins/1%20Mecha_100785277457236.png" width="240"><br><sub><b>Mecha</b></sub> |
+| <img src="photos%20skins/1%20Slime_132890619125059.png" width="240"><br><sub><b>Slime</b></sub> |  |  |
 </details>
 
 <details>
@@ -303,20 +302,19 @@ Click any category below to expand and view the included weapons and skins.
 
 
 
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 1</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 2</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 3</b></sub> |
+| | | |
 | :---: | :---: | :---: |
 </details>
 
 <details>
-<summary><b>XM1014</b> (7 skins)</summary>
+<summary><b>XM1014</b> (5 skins)</summary>
 
 
 
 | | | |
 | :---: | :---: | :---: |
-| <img src="photos%20skins/1%20Abstract_97869926504409.png" width="240"><br><sub><b>Abstract</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>BloxoBlasto</b></sub> | <img src="photos%20skins/1%20Koi_131064385117152.png" width="240"><br><sub><b>Koi</b></sub> |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Lilies</b></sub> | <img src="photos%20skins/1%20Office_137653438110642.png" width="240"><br><sub><b>Office</b></sub> | <img src="photos%20skins/1%20Splatter_136361774676153.png" width="240"><br><sub><b>Splatter</b></sub> |
-| <img src="photos%20skins/1%20WhiteLily_81875167939536.png" width="240"><br><sub><b>WhiteLily</b></sub> |  |  |
+| <img src="photos%20skins/1%20Abstract_97869926504409.png" width="240"><br><sub><b>Abstract</b></sub> | <img src="photos%20skins/1%20Koi_131064385117152.png" width="240"><br><sub><b>Koi</b></sub> | <img src="photos%20skins/1%20Office_137653438110642.png" width="240"><br><sub><b>Office</b></sub> |
+| <img src="photos%20skins/1%20Splatter_136361774676153.png" width="240"><br><sub><b>Splatter</b></sub> | <img src="photos%20skins/1%20WhiteLily_81875167939536.png" width="240"><br><sub><b>WhiteLily</b></sub> |  |
 </details>
 
 </blockquote>
@@ -334,48 +332,44 @@ Click any category below to expand and view the included weapons and skins.
 <blockquote>
 
 <details>
-<summary><b>Gut Knife</b> (19 skins)</summary>
+<summary><b>Gut Knife</b> (15 skins)</summary>
 
 
 
+| | | |
+| :---: | :---: | :---: |
 | <img src="photos%20skins/Factory%20New%20Aurora_121640032706759.png" width="240"><br><sub><b>Aurora</b></sub> | <img src="photos%20skins/Factory%20New%20BlackWidow_136907689255627.png" width="240"><br><sub><b>Blackwidow</b></sub> | <img src="photos%20skins/1%20Damascus_101745563237771.png" width="240"><br><sub><b>Damascus</b></sub> |
-| :---: | :---: | :---: |
 | <img src="photos%20skins/1%20Doodle_122235395836024.png" width="240"><br><sub><b>Doodle</b></sub> | <img src="photos%20skins/Factory%20New%20Fade_95275570528896.png" width="240"><br><sub><b>Fade</b></sub> | <img src="photos%20skins/Factory%20New%20Frostbite_104711840445578.png" width="240"><br><sub><b>Frostbite</b></sub> |
-| <img src="photos%20skins/Factory%20New%20Midnight_131381753965014.png" width="240"><br><sub><b>Midnight</b></sub> | <img src="photos%20skins/Factory%20New%20Naval_140460587804154.png" width="240"><br><sub><b>Naval</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Nebula 1 - 11</b></sub> |
-| <img src="photos%20skins/Factory%20New%20Noir_98358735156670.png" width="240"><br><sub><b>Noir</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Rusted</b></sub> | <img src="photos%20skins/Factory%20New%20Safari_122026707214371.png" width="240"><br><sub><b>Safari</b></sub> |
-| <img src="photos%20skins/Factory%20New%20Scarlet_106791821145854.png" width="240"><br><sub><b>Scarlet</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Tiger Stripes</b></sub> | <img src="photos%20skins/1%20Vanilla_107299221210297.png" width="240"><br><sub><b>Vanilla</b></sub> |
-| <img src="photos%20skins/Factory%20New%20Violet_127558628138118.png" width="240"><br><sub><b>Violet</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Viridian 1 - 9</b></sub> | <img src="photos%20skins/Factory%20New%20Whiteout_72559787453342.png" width="240"><br><sub><b>Whiteout</b></sub> |
-| <img src="photos%20skins/Factory%20New%20Woodland_79124912599935.png" width="240"><br><sub><b>Woodland</b></sub> |  |  |
+| <img src="photos%20skins/Factory%20New%20Midnight_131381753965014.png" width="240"><br><sub><b>Midnight</b></sub> | <img src="photos%20skins/Factory%20New%20Naval_140460587804154.png" width="240"><br><sub><b>Naval</b></sub> | <img src="photos%20skins/Factory%20New%20Noir_98358735156670.png" width="240"><br><sub><b>Noir</b></sub> |
+| <img src="photos%20skins/Factory%20New%20Safari_122026707214371.png" width="240"><br><sub><b>Safari</b></sub> | <img src="photos%20skins/Factory%20New%20Scarlet_106791821145854.png" width="240"><br><sub><b>Scarlet</b></sub> | <img src="photos%20skins/1%20Vanilla_107299221210297.png" width="240"><br><sub><b>Vanilla</b></sub> |
+| <img src="photos%20skins/Factory%20New%20Violet_127558628138118.png" width="240"><br><sub><b>Violet</b></sub> | <img src="photos%20skins/Factory%20New%20Whiteout_72559787453342.png" width="240"><br><sub><b>Whiteout</b></sub> | <img src="photos%20skins/Factory%20New%20Woodland_79124912599935.png" width="240"><br><sub><b>Woodland</b></sub> |
 </details>
 
 <details>
-<summary><b>Karambit</b> (20 skins)</summary>
+<summary><b>Karambit</b> (15 skins)</summary>
 
 
 
+| | | |
+| :---: | :---: | :---: |
 | <img src="photos%20skins/1%20Aurora_81439373750970.png" width="240"><br><sub><b>Aurora</b></sub> | <img src="photos%20skins/Factory%20New%20BlackWidow_136778199973384.png" width="240"><br><sub><b>Blackwidow</b></sub> | <img src="photos%20skins/Factory%20New%20Damascus_91543369886040.png" width="240"><br><sub><b>Damascus</b></sub> |
-| :---: | :---: | :---: |
 | <img src="photos%20skins/Factory%20New%20Doodle_120730938583742.png" width="240"><br><sub><b>Doodle</b></sub> | <img src="photos%20skins/Factory%20New%20Fade_74368007102644.png" width="240"><br><sub><b>Fade</b></sub> | <img src="photos%20skins/1%20Frostbite_86358839459114.png" width="240"><br><sub><b>Frostbite</b></sub> |
-| <img src="photos%20skins/1%20Midnight_93429855044540.png" width="240"><br><sub><b>Midnight</b></sub> | <img src="photos%20skins/Factory%20New%20Naval_76387784625729.png" width="240"><br><sub><b>Naval</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Nebula 1 - 11</b></sub> |
-| <img src="photos%20skins/1%20Noir_109487496929855.png" width="240"><br><sub><b>Noir</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Rusted</b></sub> | <img src="photos%20skins/Factory%20New%20Safari_93690634411905.png" width="240"><br><sub><b>Safari</b></sub> |
-| <img src="photos%20skins/Factory%20New%20Scarlet_93160113970136.png" width="240"><br><sub><b>Scarlet</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Tiger Stripes</b></sub> | <img src="photos%20skins/1%20Vanilla_100812520376881.png" width="240"><br><sub><b>Vanilla</b></sub> |
-| <img src="photos%20skins/Factory%20New%20Violet_139129013572542.png" width="240"><br><sub><b>Violet</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Viridian 1 - 9</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Wemby</b></sub> |
-| <img src="photos%20skins/Factory%20New%20Whiteout_114301226895128.png" width="240"><br><sub><b>Whiteout</b></sub> | <img src="photos%20skins/Factory%20New%20Woodland_110826146970814.png" width="240"><br><sub><b>Woodland</b></sub> |  |
+| <img src="photos%20skins/1%20Midnight_93429855044540.png" width="240"><br><sub><b>Midnight</b></sub> | <img src="photos%20skins/Factory%20New%20Naval_76387784625729.png" width="240"><br><sub><b>Naval</b></sub> | <img src="photos%20skins/1%20Noir_109487496929855.png" width="240"><br><sub><b>Noir</b></sub> |
+| <img src="photos%20skins/Factory%20New%20Safari_93690634411905.png" width="240"><br><sub><b>Safari</b></sub> | <img src="photos%20skins/Factory%20New%20Scarlet_93160113970136.png" width="240"><br><sub><b>Scarlet</b></sub> | <img src="photos%20skins/1%20Vanilla_100812520376881.png" width="240"><br><sub><b>Vanilla</b></sub> |
+| <img src="photos%20skins/Factory%20New%20Violet_139129013572542.png" width="240"><br><sub><b>Violet</b></sub> | <img src="photos%20skins/Factory%20New%20Whiteout_114301226895128.png" width="240"><br><sub><b>Whiteout</b></sub> | <img src="photos%20skins/Factory%20New%20Woodland_110826146970814.png" width="240"><br><sub><b>Woodland</b></sub> |
 </details>
 
 <details>
-<summary><b>M9 Bayonet</b> (21 skins)</summary>
+<summary><b>M9 Bayonet</b> (12 skins)</summary>
 
 
 
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>M9 Ruby</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>M9 Emerald</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>M9 Black Pearl</b></sub> |
+| | | |
 | :---: | :---: | :---: |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>M9 Sapphire</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>M9 Pink Gem</b></sub> | <img src="photos%20skins/Factory%20New%20BlackWidow_90806456943659.png" width="240"><br><sub><b>Blackwidow</b></sub> |
-| <img src="photos%20skins/Factory%20New%20Damascus_115080076019472.png" width="240"><br><sub><b>Damascus</b></sub> | <img src="photos%20skins/Factory%20New%20Doodle_125715390726858.png" width="240"><br><sub><b>Doodle</b></sub> | <img src="photos%20skins/Factory%20New%20Fade_80595388025959.png" width="240"><br><sub><b>Fade</b></sub> |
-| <img src="photos%20skins/Factory%20New%20Midnight_134444035831656.png" width="240"><br><sub><b>Midnight</b></sub> | <img src="photos%20skins/Factory%20New%20Naval_95969897826010.png" width="240"><br><sub><b>Naval</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Nebula 1 - 11</b></sub> |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Rusted</b></sub> | <img src="photos%20skins/Factory%20New%20Safari_85604205934442.png" width="240"><br><sub><b>Safari</b></sub> | <img src="photos%20skins/Factory%20New%20Scarlet_73019270186108.png" width="240"><br><sub><b>Scarlet</b></sub> |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Tiger Stripes</b></sub> | <img src="photos%20skins/1%20Vanilla_100812520376881.png" width="240"><br><sub><b>Vanilla</b></sub> | <img src="photos%20skins/Factory%20New%20Violet_129718786201649.png" width="240"><br><sub><b>Violet</b></sub> |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Viridian 1 - 9</b></sub> | <img src="photos%20skins/Factory%20New%20Whiteout_107157746622142.png" width="240"><br><sub><b>Whiteout</b></sub> | <img src="photos%20skins/Factory%20New%20Woodland_112899170359698.png" width="240"><br><sub><b>Woodland</b></sub> |
+| <img src="photos%20skins/Factory%20New%20BlackWidow_90806456943659.png" width="240"><br><sub><b>Blackwidow</b></sub> | <img src="photos%20skins/Factory%20New%20Damascus_115080076019472.png" width="240"><br><sub><b>Damascus</b></sub> | <img src="photos%20skins/Factory%20New%20Doodle_125715390726858.png" width="240"><br><sub><b>Doodle</b></sub> |
+| <img src="photos%20skins/Factory%20New%20Fade_80595388025959.png" width="240"><br><sub><b>Fade</b></sub> | <img src="photos%20skins/Factory%20New%20Midnight_134444035831656.png" width="240"><br><sub><b>Midnight</b></sub> | <img src="photos%20skins/Factory%20New%20Naval_95969897826010.png" width="240"><br><sub><b>Naval</b></sub> |
+| <img src="photos%20skins/Factory%20New%20Safari_85604205934442.png" width="240"><br><sub><b>Safari</b></sub> | <img src="photos%20skins/Factory%20New%20Scarlet_73019270186108.png" width="240"><br><sub><b>Scarlet</b></sub> | <img src="photos%20skins/1%20Vanilla_100812520376881.png" width="240"><br><sub><b>Vanilla</b></sub> |
+| <img src="photos%20skins/Factory%20New%20Violet_129718786201649.png" width="240"><br><sub><b>Violet</b></sub> | <img src="photos%20skins/Factory%20New%20Whiteout_107157746622142.png" width="240"><br><sub><b>Whiteout</b></sub> | <img src="photos%20skins/Factory%20New%20Woodland_112899170359698.png" width="240"><br><sub><b>Woodland</b></sub> |
 </details>
 
 <details>
@@ -391,44 +385,43 @@ Click any category below to expand and view the included weapons and skins.
 </details>
 
 <details>
-<summary><b>Butterfly Knife</b> (17 skins)</summary>
+<summary><b>Butterfly Knife</b> (12 skins)</summary>
 
 
 
-| <img src="photos%20skins/1%20BlackWidow_122466107044644.png" width="240"><br><sub><b>Blackwidow</b></sub> | <img src="photos%20skins/FactoryNew%20Damascus_109109777074306.png" width="240"><br><sub><b>Damascus</b></sub> | <img src="photos%20skins/FactoryNew%20Doodle_102865152153231.png" width="240"><br><sub><b>Doodle</b></sub> |
+| | | |
 | :---: | :---: | :---: |
-| <img src="photos%20skins/FactoryNew%20Fade_106697835426931.png" width="240"><br><sub><b>Fade</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Lebron James</b></sub> | <img src="photos%20skins/FactoryNew%20Midnight_82497240178553.png" width="240"><br><sub><b>Midnight</b></sub> |
-| <img src="photos%20skins/FactoryNew%20Naval_111900993940951.png" width="240"><br><sub><b>Naval</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Nebula 1 - 11</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Rusted</b></sub> |
-| <img src="photos%20skins/FactoryNew%20Safari_135033903539257.png" width="240"><br><sub><b>Safari</b></sub> | <img src="photos%20skins/FactoryNew%20Scarlet_125882948964404.png" width="240"><br><sub><b>Scarlet</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Tiger Stripes</b></sub> |
-| <img src="photos%20skins/1%20Vanilla_100812520376881.png" width="240"><br><sub><b>Vanilla</b></sub> | <img src="photos%20skins/FactoryNew%20Violet_114857309297352.png" width="240"><br><sub><b>Violet</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Viridian 1 - 9</b></sub> |
-| <img src="photos%20skins/FactoryNew%20Whiteout_139796292927038.png" width="240"><br><sub><b>Whiteout</b></sub> | <img src="photos%20skins/Factory%20New%20Woodland_79355399305691.png" width="240"><br><sub><b>Woodland</b></sub> |  |
+| <img src="photos%20skins/1%20BlackWidow_122466107044644.png" width="240"><br><sub><b>Blackwidow</b></sub> | <img src="photos%20skins/FactoryNew%20Damascus_109109777074306.png" width="240"><br><sub><b>Damascus</b></sub> | <img src="photos%20skins/FactoryNew%20Doodle_102865152153231.png" width="240"><br><sub><b>Doodle</b></sub> |
+| <img src="photos%20skins/FactoryNew%20Fade_106697835426931.png" width="240"><br><sub><b>Fade</b></sub> | <img src="photos%20skins/FactoryNew%20Midnight_82497240178553.png" width="240"><br><sub><b>Midnight</b></sub> | <img src="photos%20skins/FactoryNew%20Naval_111900993940951.png" width="240"><br><sub><b>Naval</b></sub> |
+| <img src="photos%20skins/FactoryNew%20Safari_135033903539257.png" width="240"><br><sub><b>Safari</b></sub> | <img src="photos%20skins/FactoryNew%20Scarlet_125882948964404.png" width="240"><br><sub><b>Scarlet</b></sub> | <img src="photos%20skins/1%20Vanilla_100812520376881.png" width="240"><br><sub><b>Vanilla</b></sub> |
+| <img src="photos%20skins/FactoryNew%20Violet_114857309297352.png" width="240"><br><sub><b>Violet</b></sub> | <img src="photos%20skins/FactoryNew%20Whiteout_139796292927038.png" width="240"><br><sub><b>Whiteout</b></sub> | <img src="photos%20skins/Factory%20New%20Woodland_79355399305691.png" width="240"><br><sub><b>Woodland</b></sub> |
 </details>
 
 <details>
-<summary><b>Flip Knife</b> (17 skins)</summary>
+<summary><b>Flip Knife</b> (15 skins)</summary>
 
 
 
-| <img src="photos%20skins/Factory%20New%20Aurora_128576804864738.png" width="240"><br><sub><b>Aurora</b></sub> | <img src="photos%20skins/Factory%20New%20BlackWidow_111788837058048.png" width="240"><br><sub><b>Blackwidow</b></sub> | <img src="photos%20skins/1%20Damascus_75547079494434.png" width="240"><br><sub><b>Damascus</b></sub> |
+| | | |
 | :---: | :---: | :---: |
+| <img src="photos%20skins/Factory%20New%20Aurora_128576804864738.png" width="240"><br><sub><b>Aurora</b></sub> | <img src="photos%20skins/Factory%20New%20BlackWidow_111788837058048.png" width="240"><br><sub><b>Blackwidow</b></sub> | <img src="photos%20skins/1%20Damascus_75547079494434.png" width="240"><br><sub><b>Damascus</b></sub> |
 | <img src="photos%20skins/1%20Doodle_86327515769889.png" width="240"><br><sub><b>Doodle</b></sub> | <img src="photos%20skins/Factory%20New%20Fade_122890588562444.png" width="240"><br><sub><b>Fade</b></sub> | <img src="photos%20skins/Factory%20New%20Frostbite_138793965073702.png" width="240"><br><sub><b>Frostbite</b></sub> |
 | <img src="photos%20skins/Factory%20New%20Midnight_96364895911319.png" width="240"><br><sub><b>Midnight</b></sub> | <img src="photos%20skins/Factory%20New%20Naval_107121758345982.png" width="240"><br><sub><b>Naval</b></sub> | <img src="photos%20skins/Factory%20New%20Noir_84089827338039.png" width="240"><br><sub><b>Noir</b></sub> |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Rusted</b></sub> | <img src="photos%20skins/Factory%20New%20Safari_97682388773446.png" width="240"><br><sub><b>Safari</b></sub> | <img src="photos%20skins/Factory%20New%20Scarlet_135381813993407.png" width="240"><br><sub><b>Scarlet</b></sub> |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Tiger Stripes</b></sub> | <img src="photos%20skins/1%20Vanilla_100812520376881.png" width="240"><br><sub><b>Vanilla</b></sub> | <img src="photos%20skins/Factory%20New%20Violet_110253575097439.png" width="240"><br><sub><b>Violet</b></sub> |
-| <img src="photos%20skins/Factory%20New%20Whiteout_125533978118469.png" width="240"><br><sub><b>Whiteout</b></sub> | <img src="photos%20skins/Factory%20New%20Woodland_79355399305691.png" width="240"><br><sub><b>Woodland</b></sub> |  |
+| <img src="photos%20skins/Factory%20New%20Safari_97682388773446.png" width="240"><br><sub><b>Safari</b></sub> | <img src="photos%20skins/Factory%20New%20Scarlet_135381813993407.png" width="240"><br><sub><b>Scarlet</b></sub> | <img src="photos%20skins/1%20Vanilla_100812520376881.png" width="240"><br><sub><b>Vanilla</b></sub> |
+| <img src="photos%20skins/Factory%20New%20Violet_110253575097439.png" width="240"><br><sub><b>Violet</b></sub> | <img src="photos%20skins/Factory%20New%20Whiteout_125533978118469.png" width="240"><br><sub><b>Whiteout</b></sub> | <img src="photos%20skins/Factory%20New%20Woodland_79355399305691.png" width="240"><br><sub><b>Woodland</b></sub> |
 </details>
 
 <details>
-<summary><b>Stiletto Knife</b> (14 skins)</summary>
+<summary><b>Stiletto Knife</b> (12 skins)</summary>
 
 
 
-| <img src="photos%20skins/1%20Blackwidow_129449718166052.png" width="240"><br><sub><b>Blackwidow</b></sub> | <img src="photos%20skins/1%20Damascus_127468787069985.png" width="240"><br><sub><b>Damascus</b></sub> | <img src="photos%20skins/1%20Doodle_80165507327550.png" width="240"><br><sub><b>Doodle</b></sub> |
+| | | |
 | :---: | :---: | :---: |
+| <img src="photos%20skins/1%20Blackwidow_129449718166052.png" width="240"><br><sub><b>Blackwidow</b></sub> | <img src="photos%20skins/1%20Damascus_127468787069985.png" width="240"><br><sub><b>Damascus</b></sub> | <img src="photos%20skins/1%20Doodle_80165507327550.png" width="240"><br><sub><b>Doodle</b></sub> |
 | <img src="photos%20skins/1%20Fade_98305035734329.png" width="240"><br><sub><b>Fade</b></sub> | <img src="photos%20skins/1%20Midnight_70369357875598.png" width="240"><br><sub><b>Midnight</b></sub> | <img src="photos%20skins/1%20Naval_111075581917461.png" width="240"><br><sub><b>Naval</b></sub> |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Rusted</b></sub> | <img src="photos%20skins/1%20Safari_128389123015241.png" width="240"><br><sub><b>Safari</b></sub> | <img src="photos%20skins/1%20Scarlet_110954143502335.png" width="240"><br><sub><b>Scarlet</b></sub> |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Tiger Stripes</b></sub> | <img src="photos%20skins/1%20Vanilla_100812520376881.png" width="240"><br><sub><b>Vanilla</b></sub> | <img src="photos%20skins/1%20Violet_87519753219275.png" width="240"><br><sub><b>Violet</b></sub> |
-| <img src="photos%20skins/1%20Whiteout_100757791260777.png" width="240"><br><sub><b>Whiteout</b></sub> | <img src="photos%20skins/1%20Woodland_128823555948958.png" width="240"><br><sub><b>Woodland</b></sub> |  |
+| <img src="photos%20skins/1%20Safari_128389123015241.png" width="240"><br><sub><b>Safari</b></sub> | <img src="photos%20skins/1%20Scarlet_110954143502335.png" width="240"><br><sub><b>Scarlet</b></sub> | <img src="photos%20skins/1%20Vanilla_100812520376881.png" width="240"><br><sub><b>Vanilla</b></sub> |
+| <img src="photos%20skins/1%20Violet_87519753219275.png" width="240"><br><sub><b>Violet</b></sub> | <img src="photos%20skins/1%20Whiteout_100757791260777.png" width="240"><br><sub><b>Whiteout</b></sub> | <img src="photos%20skins/1%20Woodland_128823555948958.png" width="240"><br><sub><b>Woodland</b></sub> |
 </details>
 
 <details>
@@ -436,7 +429,7 @@ Click any category below to expand and view the included weapons and skins.
 
 
 
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 1</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 2</b></sub> |  |
+| | | |
 | :---: | :---: | :---: |
 </details>
 
@@ -450,47 +443,44 @@ Click any category below to expand and view the included weapons and skins.
 <blockquote>
 
 <details>
-<summary><b>Gut Knife</b> (19 skins)</summary>
+<summary><b>Gut Knife</b> (15 skins)</summary>
 
 
 
+| | | |
+| :---: | :---: | :---: |
 | <img src="photos%20skins/Factory%20New%20Aurora_121640032706759.png" width="240"><br><sub><b>Aurora</b></sub> | <img src="photos%20skins/Factory%20New%20BlackWidow_136907689255627.png" width="240"><br><sub><b>Blackwidow</b></sub> | <img src="photos%20skins/1%20Damascus_101745563237771.png" width="240"><br><sub><b>Damascus</b></sub> |
-| :---: | :---: | :---: |
 | <img src="photos%20skins/1%20Doodle_122235395836024.png" width="240"><br><sub><b>Doodle</b></sub> | <img src="photos%20skins/Factory%20New%20Fade_95275570528896.png" width="240"><br><sub><b>Fade</b></sub> | <img src="photos%20skins/Factory%20New%20Frostbite_104711840445578.png" width="240"><br><sub><b>Frostbite</b></sub> |
-| <img src="photos%20skins/Factory%20New%20Midnight_131381753965014.png" width="240"><br><sub><b>Midnight</b></sub> | <img src="photos%20skins/Factory%20New%20Naval_140460587804154.png" width="240"><br><sub><b>Naval</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Nebula 1 - 11</b></sub> |
-| <img src="photos%20skins/Factory%20New%20Noir_98358735156670.png" width="240"><br><sub><b>Noir</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Rusted</b></sub> | <img src="photos%20skins/Factory%20New%20Safari_122026707214371.png" width="240"><br><sub><b>Safari</b></sub> |
-| <img src="photos%20skins/Factory%20New%20Scarlet_106791821145854.png" width="240"><br><sub><b>Scarlet</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Tiger Stripes</b></sub> | <img src="photos%20skins/1%20Vanilla_100812520376881.png" width="240"><br><sub><b>Vanilla</b></sub> |
-| <img src="photos%20skins/Factory%20New%20Violet_127558628138118.png" width="240"><br><sub><b>Violet</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Viridian 1 - 9</b></sub> | <img src="photos%20skins/Factory%20New%20Whiteout_72559787453342.png" width="240"><br><sub><b>Whiteout</b></sub> |
-| <img src="photos%20skins/Factory%20New%20Woodland_79124912599935.png" width="240"><br><sub><b>Woodland</b></sub> |  |  |
+| <img src="photos%20skins/Factory%20New%20Midnight_131381753965014.png" width="240"><br><sub><b>Midnight</b></sub> | <img src="photos%20skins/Factory%20New%20Naval_140460587804154.png" width="240"><br><sub><b>Naval</b></sub> | <img src="photos%20skins/Factory%20New%20Noir_98358735156670.png" width="240"><br><sub><b>Noir</b></sub> |
+| <img src="photos%20skins/Factory%20New%20Safari_122026707214371.png" width="240"><br><sub><b>Safari</b></sub> | <img src="photos%20skins/Factory%20New%20Scarlet_106791821145854.png" width="240"><br><sub><b>Scarlet</b></sub> | <img src="photos%20skins/1%20Vanilla_100812520376881.png" width="240"><br><sub><b>Vanilla</b></sub> |
+| <img src="photos%20skins/Factory%20New%20Violet_127558628138118.png" width="240"><br><sub><b>Violet</b></sub> | <img src="photos%20skins/Factory%20New%20Whiteout_72559787453342.png" width="240"><br><sub><b>Whiteout</b></sub> | <img src="photos%20skins/Factory%20New%20Woodland_79124912599935.png" width="240"><br><sub><b>Woodland</b></sub> |
 </details>
 
 <details>
-<summary><b>Karambit</b> (21 skins)</summary>
+<summary><b>Karambit</b> (15 skins)</summary>
 
 
 
+| | | |
+| :---: | :---: | :---: |
 | <img src="photos%20skins/Factory%20New%20Aurora_121640032706759.png" width="240"><br><sub><b>Aurora</b></sub> | <img src="photos%20skins/Factory%20New%20BlackWidow_136907689255627.png" width="240"><br><sub><b>Blackwidow</b></sub> | <img src="photos%20skins/Factory%20New%20Damascus_91543369886040.png" width="240"><br><sub><b>Damascus</b></sub> |
-| :---: | :---: | :---: |
 | <img src="photos%20skins/Factory%20New%20Doodle_120730938583742.png" width="240"><br><sub><b>Doodle</b></sub> | <img src="photos%20skins/Factory%20New%20Fade_74368007102644.png" width="240"><br><sub><b>Fade</b></sub> | <img src="photos%20skins/1%20Frostbite_86358839459114.png" width="240"><br><sub><b>Frostbite</b></sub> |
-| <img src="photos%20skins/1%20Midnight_93429855044540.png" width="240"><br><sub><b>Midnight</b></sub> | <img src="photos%20skins/Factory%20New%20Naval_76387784625729.png" width="240"><br><sub><b>Naval</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Nebula 1 - 11</b></sub> |
-| <img src="photos%20skins/Factory%20New%20Noir_131209897519753.png" width="240"><br><sub><b>Noir</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Rusted</b></sub> | <img src="photos%20skins/Factory%20New%20Safari_93690634411905.png" width="240"><br><sub><b>Safari</b></sub> |
-| <img src="photos%20skins/Factory%20New%20Scarlet_93160113970136.png" width="240"><br><sub><b>Scarlet</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Tiger Stripes</b></sub> | <img src="photos%20skins/1%20Vanilla_100812520376881.png" width="240"><br><sub><b>Vanilla</b></sub> |
-| <img src="photos%20skins/Factory%20New%20Violet_139129013572542.png" width="240"><br><sub><b>Violet</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Viridian 1 - 9</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Wemby</b></sub> |
-| <img src="photos%20skins/Factory%20New%20Whiteout_114301226895128.png" width="240"><br><sub><b>Whiteout</b></sub> | <img src="photos%20skins/Factory%20New%20Woodland_112899170359698.png" width="240"><br><sub><b>Woodland</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Pure Silver Karambit</b></sub> |
+| <img src="photos%20skins/1%20Midnight_93429855044540.png" width="240"><br><sub><b>Midnight</b></sub> | <img src="photos%20skins/Factory%20New%20Naval_76387784625729.png" width="240"><br><sub><b>Naval</b></sub> | <img src="photos%20skins/Factory%20New%20Noir_131209897519753.png" width="240"><br><sub><b>Noir</b></sub> |
+| <img src="photos%20skins/Factory%20New%20Safari_93690634411905.png" width="240"><br><sub><b>Safari</b></sub> | <img src="photos%20skins/Factory%20New%20Scarlet_93160113970136.png" width="240"><br><sub><b>Scarlet</b></sub> | <img src="photos%20skins/1%20Vanilla_100812520376881.png" width="240"><br><sub><b>Vanilla</b></sub> |
+| <img src="photos%20skins/Factory%20New%20Violet_139129013572542.png" width="240"><br><sub><b>Violet</b></sub> | <img src="photos%20skins/Factory%20New%20Whiteout_114301226895128.png" width="240"><br><sub><b>Whiteout</b></sub> | <img src="photos%20skins/Factory%20New%20Woodland_112899170359698.png" width="240"><br><sub><b>Woodland</b></sub> |
 </details>
 
 <details>
-<summary><b>M9 Bayonet</b> (16 skins)</summary>
+<summary><b>M9 Bayonet</b> (12 skins)</summary>
 
 
 
-| <img src="photos%20skins/Factory%20New%20BlackWidow_90806456943659.png" width="240"><br><sub><b>Blackwidow</b></sub> | <img src="photos%20skins/Factory%20New%20Damascus_115080076019472.png" width="240"><br><sub><b>Damascus</b></sub> | <img src="photos%20skins/Factory%20New%20Doodle_125715390726858.png" width="240"><br><sub><b>Doodle</b></sub> |
+| | | |
 | :---: | :---: | :---: |
+| <img src="photos%20skins/Factory%20New%20BlackWidow_90806456943659.png" width="240"><br><sub><b>Blackwidow</b></sub> | <img src="photos%20skins/Factory%20New%20Damascus_115080076019472.png" width="240"><br><sub><b>Damascus</b></sub> | <img src="photos%20skins/Factory%20New%20Doodle_125715390726858.png" width="240"><br><sub><b>Doodle</b></sub> |
 | <img src="photos%20skins/Factory%20New%20Fade_80595388025959.png" width="240"><br><sub><b>Fade</b></sub> | <img src="photos%20skins/Factory%20New%20Midnight_134444035831656.png" width="240"><br><sub><b>Midnight</b></sub> | <img src="photos%20skins/Factory%20New%20Naval_95969897826010.png" width="240"><br><sub><b>Naval</b></sub> |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Nebula 1 - 11</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Rusted</b></sub> | <img src="photos%20skins/Factory%20New%20Safari_85604205934442.png" width="240"><br><sub><b>Safari</b></sub> |
-| <img src="photos%20skins/Factory%20New%20Scarlet_73019270186108.png" width="240"><br><sub><b>Scarlet</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Tiger Stripes</b></sub> | <img src="photos%20skins/1%20Vanilla_100812520376881.png" width="240"><br><sub><b>Vanilla</b></sub> |
-| <img src="photos%20skins/Factory%20New%20Violet_129718786201649.png" width="240"><br><sub><b>Violet</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Viridian 1 - 9</b></sub> | <img src="photos%20skins/Factory%20New%20Whiteout_107157746622142.png" width="240"><br><sub><b>Whiteout</b></sub> |
-| <img src="photos%20skins/Factory%20New%20Woodland_112899170359698.png" width="240"><br><sub><b>Woodland</b></sub> |  |  |
+| <img src="photos%20skins/Factory%20New%20Safari_85604205934442.png" width="240"><br><sub><b>Safari</b></sub> | <img src="photos%20skins/Factory%20New%20Scarlet_73019270186108.png" width="240"><br><sub><b>Scarlet</b></sub> | <img src="photos%20skins/1%20Vanilla_100812520376881.png" width="240"><br><sub><b>Vanilla</b></sub> |
+| <img src="photos%20skins/Factory%20New%20Violet_129718786201649.png" width="240"><br><sub><b>Violet</b></sub> | <img src="photos%20skins/Factory%20New%20Whiteout_107157746622142.png" width="240"><br><sub><b>Whiteout</b></sub> | <img src="photos%20skins/Factory%20New%20Woodland_112899170359698.png" width="240"><br><sub><b>Woodland</b></sub> |
 </details>
 
 <details>
@@ -506,44 +496,43 @@ Click any category below to expand and view the included weapons and skins.
 </details>
 
 <details>
-<summary><b>Butterfly Knife</b> (17 skins)</summary>
+<summary><b>Butterfly Knife</b> (12 skins)</summary>
 
 
 
-| <img src="photos%20skins/FactoryNew%20BlackWidow_109975631075651.png" width="240"><br><sub><b>Blackwidow</b></sub> | <img src="photos%20skins/1%20Damascus_101745563237771.png" width="240"><br><sub><b>Damascus</b></sub> | <img src="photos%20skins/FactoryNew%20Doodle_102865152153231.png" width="240"><br><sub><b>Doodle</b></sub> |
+| | | |
 | :---: | :---: | :---: |
-| <img src="photos%20skins/FactoryNew%20Fade_106697835426931.png" width="240"><br><sub><b>Fade</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Lebron James</b></sub> | <img src="photos%20skins/FactoryNew%20Midnight_82497240178553.png" width="240"><br><sub><b>Midnight</b></sub> |
-| <img src="photos%20skins/FactoryNew%20Naval_111900993940951.png" width="240"><br><sub><b>Naval</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Nebula 1 - 11</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Rusted</b></sub> |
-| <img src="photos%20skins/FactoryNew%20Safari_135033903539257.png" width="240"><br><sub><b>Safari</b></sub> | <img src="photos%20skins/FactoryNew%20Scarlet_125882948964404.png" width="240"><br><sub><b>Scarlet</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Tiger Stripes</b></sub> |
-| <img src="photos%20skins/1%20Vanilla_100812520376881.png" width="240"><br><sub><b>Vanilla</b></sub> | <img src="photos%20skins/FactoryNew%20Violet_114857309297352.png" width="240"><br><sub><b>Violet</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Viridian 1 - 9</b></sub> |
-| <img src="photos%20skins/FactoryNew%20Whiteout_139796292927038.png" width="240"><br><sub><b>Whiteout</b></sub> | <img src="photos%20skins/FactoryNew%20Woodland_78162582750708.png" width="240"><br><sub><b>Woodland</b></sub> |  |
+| <img src="photos%20skins/FactoryNew%20BlackWidow_109975631075651.png" width="240"><br><sub><b>Blackwidow</b></sub> | <img src="photos%20skins/1%20Damascus_101745563237771.png" width="240"><br><sub><b>Damascus</b></sub> | <img src="photos%20skins/FactoryNew%20Doodle_102865152153231.png" width="240"><br><sub><b>Doodle</b></sub> |
+| <img src="photos%20skins/FactoryNew%20Fade_106697835426931.png" width="240"><br><sub><b>Fade</b></sub> | <img src="photos%20skins/FactoryNew%20Midnight_82497240178553.png" width="240"><br><sub><b>Midnight</b></sub> | <img src="photos%20skins/FactoryNew%20Naval_111900993940951.png" width="240"><br><sub><b>Naval</b></sub> |
+| <img src="photos%20skins/FactoryNew%20Safari_135033903539257.png" width="240"><br><sub><b>Safari</b></sub> | <img src="photos%20skins/FactoryNew%20Scarlet_125882948964404.png" width="240"><br><sub><b>Scarlet</b></sub> | <img src="photos%20skins/1%20Vanilla_100812520376881.png" width="240"><br><sub><b>Vanilla</b></sub> |
+| <img src="photos%20skins/FactoryNew%20Violet_114857309297352.png" width="240"><br><sub><b>Violet</b></sub> | <img src="photos%20skins/FactoryNew%20Whiteout_139796292927038.png" width="240"><br><sub><b>Whiteout</b></sub> | <img src="photos%20skins/FactoryNew%20Woodland_78162582750708.png" width="240"><br><sub><b>Woodland</b></sub> |
 </details>
 
 <details>
-<summary><b>Flip Knife</b> (17 skins)</summary>
+<summary><b>Flip Knife</b> (15 skins)</summary>
 
 
 
-| <img src="photos%20skins/Factory%20New%20Aurora_128576804864738.png" width="240"><br><sub><b>Aurora</b></sub> | <img src="photos%20skins/Factory%20New%20BlackWidow_111788837058048.png" width="240"><br><sub><b>Blackwidow</b></sub> | <img src="photos%20skins/1%20Damascus_75547079494434.png" width="240"><br><sub><b>Damascus</b></sub> |
+| | | |
 | :---: | :---: | :---: |
+| <img src="photos%20skins/Factory%20New%20Aurora_128576804864738.png" width="240"><br><sub><b>Aurora</b></sub> | <img src="photos%20skins/Factory%20New%20BlackWidow_111788837058048.png" width="240"><br><sub><b>Blackwidow</b></sub> | <img src="photos%20skins/1%20Damascus_75547079494434.png" width="240"><br><sub><b>Damascus</b></sub> |
 | <img src="photos%20skins/1%20Doodle_86327515769889.png" width="240"><br><sub><b>Doodle</b></sub> | <img src="photos%20skins/Factory%20New%20Fade_122890588562444.png" width="240"><br><sub><b>Fade</b></sub> | <img src="photos%20skins/Factory%20New%20Frostbite_138793965073702.png" width="240"><br><sub><b>Frostbite</b></sub> |
 | <img src="photos%20skins/Factory%20New%20Midnight_96364895911319.png" width="240"><br><sub><b>Midnight</b></sub> | <img src="photos%20skins/Factory%20New%20Naval_107121758345982.png" width="240"><br><sub><b>Naval</b></sub> | <img src="photos%20skins/Factory%20New%20Noir_84089827338039.png" width="240"><br><sub><b>Noir</b></sub> |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Rusted</b></sub> | <img src="photos%20skins/Factory%20New%20Safari_97682388773446.png" width="240"><br><sub><b>Safari</b></sub> | <img src="photos%20skins/Factory%20New%20Scarlet_135381813993407.png" width="240"><br><sub><b>Scarlet</b></sub> |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Tiger Stripes</b></sub> | <img src="photos%20skins/1%20Vanilla_100812520376881.png" width="240"><br><sub><b>Vanilla</b></sub> | <img src="photos%20skins/Factory%20New%20Violet_110253575097439.png" width="240"><br><sub><b>Violet</b></sub> |
-| <img src="photos%20skins/Factory%20New%20Whiteout_125533978118469.png" width="240"><br><sub><b>Whiteout</b></sub> | <img src="photos%20skins/Factory%20New%20Woodland_79355399305691.png" width="240"><br><sub><b>Woodland</b></sub> |  |
+| <img src="photos%20skins/Factory%20New%20Safari_97682388773446.png" width="240"><br><sub><b>Safari</b></sub> | <img src="photos%20skins/Factory%20New%20Scarlet_135381813993407.png" width="240"><br><sub><b>Scarlet</b></sub> | <img src="photos%20skins/1%20Vanilla_100812520376881.png" width="240"><br><sub><b>Vanilla</b></sub> |
+| <img src="photos%20skins/Factory%20New%20Violet_110253575097439.png" width="240"><br><sub><b>Violet</b></sub> | <img src="photos%20skins/Factory%20New%20Whiteout_125533978118469.png" width="240"><br><sub><b>Whiteout</b></sub> | <img src="photos%20skins/Factory%20New%20Woodland_79355399305691.png" width="240"><br><sub><b>Woodland</b></sub> |
 </details>
 
 <details>
-<summary><b>Stiletto Knife</b> (14 skins)</summary>
+<summary><b>Stiletto Knife</b> (12 skins)</summary>
 
 
 
-| <img src="photos%20skins/1%20Blackwidow_129449718166052.png" width="240"><br><sub><b>Blackwidow</b></sub> | <img src="photos%20skins/1%20Damascus_127468787069985.png" width="240"><br><sub><b>Damascus</b></sub> | <img src="photos%20skins/1%20Doodle_104753424317286.png" width="240"><br><sub><b>Doodle</b></sub> |
+| | | |
 | :---: | :---: | :---: |
+| <img src="photos%20skins/1%20Blackwidow_129449718166052.png" width="240"><br><sub><b>Blackwidow</b></sub> | <img src="photos%20skins/1%20Damascus_127468787069985.png" width="240"><br><sub><b>Damascus</b></sub> | <img src="photos%20skins/1%20Doodle_104753424317286.png" width="240"><br><sub><b>Doodle</b></sub> |
 | <img src="photos%20skins/1%20Fade_98305035734329.png" width="240"><br><sub><b>Fade</b></sub> | <img src="photos%20skins/1%20Midnight_70369357875598.png" width="240"><br><sub><b>Midnight</b></sub> | <img src="photos%20skins/1%20Naval_111075581917461.png" width="240"><br><sub><b>Naval</b></sub> |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Rusted</b></sub> | <img src="photos%20skins/1%20Safari_128389123015241.png" width="240"><br><sub><b>Safari</b></sub> | <img src="photos%20skins/1%20Scarlet_110954143502335.png" width="240"><br><sub><b>Scarlet</b></sub> |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Tiger Stripes</b></sub> | <img src="photos%20skins/1%20Vanilla_100812520376881.png" width="240"><br><sub><b>Vanilla</b></sub> | <img src="photos%20skins/1%20Violet_122826325708875.png" width="240"><br><sub><b>Violet</b></sub> |
-| <img src="photos%20skins/1%20Whiteout_100757791260777.png" width="240"><br><sub><b>Whiteout</b></sub> | <img src="photos%20skins/1%20Woodland_128823555948958.png" width="240"><br><sub><b>Woodland</b></sub> |  |
+| <img src="photos%20skins/1%20Safari_128389123015241.png" width="240"><br><sub><b>Safari</b></sub> | <img src="photos%20skins/1%20Scarlet_110954143502335.png" width="240"><br><sub><b>Scarlet</b></sub> | <img src="photos%20skins/1%20Vanilla_100812520376881.png" width="240"><br><sub><b>Vanilla</b></sub> |
+| <img src="photos%20skins/1%20Violet_122826325708875.png" width="240"><br><sub><b>Violet</b></sub> | <img src="photos%20skins/1%20Whiteout_100757791260777.png" width="240"><br><sub><b>Whiteout</b></sub> | <img src="photos%20skins/1%20Woodland_128823555948958.png" width="240"><br><sub><b>Woodland</b></sub> |
 </details>
 
 <details>
@@ -551,7 +540,7 @@ Click any category below to expand and view the included weapons and skins.
 
 
 
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 1</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skin 2</b></sub> |  |
+| | | |
 | :---: | :---: | :---: |
 </details>
 
@@ -683,7 +672,7 @@ Click any category below to expand and view the included weapons and skins.
 
 
 
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skybox 1</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skybox 2</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Skybox 3</b></sub> |
+| | | |
 | :---: | :---: | :---: |
 </details>
 
