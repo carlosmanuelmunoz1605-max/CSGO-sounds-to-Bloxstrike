@@ -234,7 +234,7 @@ Click any category below to expand and view the included weapons and skins.
 </details>
 
 <details>
-<summary><b>MP9</b> (10 skins)</summary>
+<summary><b>MP9</b> (11 skins)</summary>
 
 
 
@@ -273,7 +273,7 @@ Click any category below to expand and view the included weapons and skins.
 </details>
 
 <details>
-<summary><b>Negev</b> (4 skins)</summary>
+<summary><b>Negev</b> (5 skins)</summary>
 
 
 
@@ -283,7 +283,7 @@ Click any category below to expand and view the included weapons and skins.
 </details>
 
 <details>
-<summary><b>Nova</b> (7 skins)</summary>
+<summary><b>Nova</b> (9 skins)</summary>
 
 
 
@@ -303,7 +303,7 @@ Click any category below to expand and view the included weapons and skins.
 </details>
 
 <details>
-<summary><b>XM1014</b> (6 skins)</summary>
+<summary><b>XM1014</b> (7 skins)</summary>
 
 
 

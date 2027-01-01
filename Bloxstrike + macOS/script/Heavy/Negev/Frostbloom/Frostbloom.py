@@ -3,7 +3,7 @@ import json, os, re, sys
 sys.setrecursionlimit(5000)
 
 arma_obj = "Negev"
-skin_obj = "Frostbloom"
+skin_obj = "FrostBloom"
 bando_obj = ""
 es_cuchillo = "0"
 desgaste_obj = "Factory New"
