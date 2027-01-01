@@ -145,8 +145,8 @@ Click any category below to expand and view the included weapons and skins.
 | <img src="photos%20skins/r_2118766003.png" width="240"><br><sub><b>Bronze Elite</b></sub> | <img src="photos%20skins/r_2118766003.png" width="240"><br><sub><b>Circuit</b></sub> | <img src="photos%20skins/1%20Freedom_139648329385254.png" width="240"><br><sub><b>Freedom</b></sub> |
 | <img src="photos%20skins/1%20Hero%20of%20Hell_130928024717602.png" width="240"><br><sub><b>Hero of Hell</b></sub> | <img src="photos%20skins/1%20High%20Octane_136112070369501.png" width="240"><br><sub><b>High Octane</b></sub> | <img src="photos%20skins/3%20Lore_97248506057900.png" width="240"><br><sub><b>Lore</b></sub> |
 | <img src="photos%20skins/r_2118766003.png" width="240"><br><sub><b>Mercy</b></sub> | <img src="photos%20skins/1%20Paranoia_97054421713962.png" width="240"><br><sub><b>Paranoia</b></sub> | <img src="photos%20skins/1%20PermaFrost_119477576365240.png" width="240"><br><sub><b>Permafrost</b></sub> |
-| <sub><b>Punk</b></sub> | <img src="photos%20skins/1%20Racer8_116218659152633.png" width="240"><br><sub><b>Racer8</b></sub> | <img src="photos%20skins/r_2118766003.png" width="240"><br><sub><b>Spectrum</b></sub> |
-| <img src="photos%20skins/r_2118766003.png" width="240"><br><sub><b>Turbo</b></sub> | <sub><b>Velocity</b></sub> |  |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Punk</b></sub> | <img src="photos%20skins/1%20Racer8_116218659152633.png" width="240"><br><sub><b>Racer8</b></sub> | <img src="photos%20skins/r_2118766003.png" width="240"><br><sub><b>Spectrum</b></sub> |
+| <img src="photos%20skins/r_2118766003.png" width="240"><br><sub><b>Turbo</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Velocity</b></sub> |  |
 
 </details>
 
