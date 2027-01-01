@@ -1,13 +1,23 @@
-@echo off
-title Equipar Five-SeveN - Icecap (Factory New)
-powershell -NoProfile -ExecutionPolicy Bypass -Command "$c = (Get-Content -LiteralPath '%~f0' | Select-Object -Skip 6) -join [Environment]::NewLine; Invoke-Expression $c"
-pause
-exit /b
-
-$armaObjetivo = "Five-SeveN"
-$skinObjetivo = "Icecap"
-$bandoObjetivo = ""
-$esCuchillo = "0"
+@echo off
+
+title Equipar Five-SeveN - Icecap (Factory New)
+
+powershell -NoProfile -ExecutionPolicy Bypass -Command "$c = (Get-Content -LiteralPath '%~f0' | Select-Object -Skip 6) -join [Environment]::NewLine; Invoke-Expression $c"
+
+pause
+
+exit /b
+
+
+
+$armaObjetivo = "Five-SeveN"
+
+$skinObjetivo = "Icecap"
+
+$bandoObjetivo = ""
+
+$esCuchillo = "0"
+
 $desgasteObjetivo = "Factory New"
 $jsonPath = "$env:LOCALAPPDATA\FleasionNT\configs\Bloxstrike.json"
 if (-not (Test-Path $jsonPath)) { Write-Host "ERROR: No se encontro $jsonPath" -ForegroundColor Red; exit 1 }
