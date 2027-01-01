@@ -13,8 +13,27 @@ $desgasteObjetivo = "Factory New"
 $jsonPath = "$env:LOCALAPPDATA\FleasionNT\configs\Bloxstrike.json"
 if (-not (Test-Path $jsonPath)) { Write-Host "ERROR: No se encontro $jsonPath" -ForegroundColor Red; exit 1 }
 
+$userDir = [Environment]::GetFolderPath('UserProfile')
+$dlDirs = @("$userDir\Downloads", "$userDir\OneDrive\Downloads") | Where-Object { Test-Path $_ }
+
 $data = Get-Content -Path $jsonPath -Raw -Encoding UTF8 | ConvertFrom-Json
 function Set-Prop($o, $p, $v) { Add-Member -InputObject $o -NotePropertyName $p -NotePropertyValue $v -Force }
+
+function Arreglar-Obj($n) {
+    if ($n.PSObject.Properties['local_path'] -and $n.local_path -match '\.obj$') {
+        $fileName = [System.IO.Path]::GetFileName($n.local_path)
+        foreach ($d in $dlDirs) {
+            $cand = Join-Path $d $fileName
+            if (Test-Path $cand) {
+                Set-Prop $n 'local_path' $cand
+                break
+            }
+        }
+    }
+    if ($n.PSObject.Properties['children']) {
+        foreach ($h in $n.children) { Arreglar-Obj $h }
+    }
+}
 
 function Activar-Arbol($n, $activar, $enSkinElegida) {
     $nom = if ($n.PSObject.Properties['name']) { $n.name } else { "" }
@@ -68,10 +87,13 @@ function Buscar-Arma($n, $bando="") {
 }
 
 $ok = $false
-foreach ($r in $data.replacement_rules) { if (Buscar-Arma $r "") { $ok = $true } }
+foreach ($r in $data.replacement_rules) {
+    Arreglar-Obj $r
+    if (Buscar-Arma $r "") { $ok = $true }
+}
 if ($ok) {
     [System.IO.File]::WriteAllText($jsonPath, ($data | ConvertTo-Json -Depth 20), [System.Text.UTF8Encoding]::new($false))
-    Write-Host "LISTO! Activado $bandoObjetivo $armaObjetivo | $skinObjetivo ($desgasteObjetivo)." -ForegroundColor Green
+    Write-Host "LISTO! Activado $bandoObjetivo $armaObjetivo | $skinObjetivo ($desgasteObjetivo) y rutas .obj actualizadas a Downloads." -ForegroundColor Green
 } else {
     Write-Host "No se encontro '$armaObjetivo' en Bloxstrike.json" -ForegroundColor Yellow
 }
