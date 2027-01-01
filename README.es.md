@@ -710,4 +710,9 @@ Download the latest pack from the **[Releases](../../releases)** tab on the righ
 ---
 
 ## 📖 Instalación / Tutorial
+---
 
+### 🎥 Video Tutoriales
+
+* **Instalación Base y Modelos 3D (`.obj`):** *(Próximamente / Pega aquí el enlace del video)*
+* **Cómo Equipar Skins:** *(Próximamente / Pega aquí el enlace del video)*
