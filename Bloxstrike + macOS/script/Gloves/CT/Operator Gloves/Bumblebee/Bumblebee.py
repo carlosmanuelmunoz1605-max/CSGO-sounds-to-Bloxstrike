@@ -4,6 +4,7 @@ sys.setrecursionlimit(5000)
 tipo_guante = "Operator Gloves (COMPLETE)"
 skin_obj = "Bumblebee"
 bando_obj = "CT"
+desgaste_obj = "Factory New"
 
 paths = [
     os.path.expanduser("~/Library/Application Support/FleasionNT/configs/Bloxstrike.json"),
@@ -23,32 +24,44 @@ def set_all(n, val):
     for h in n.get("children", []):
         set_all(h, val)
 
+def activar_wears(n, elegida, en_fn=True):
+    nom = n.get("name", "")
+    if re.search(r"Factory New|Minimal Wear|Field-Tested|Well-Worn|Battle-Scarred", nom):
+        en_fn = (desgaste_obj in nom)
+    n["enabled"] = bool(elegida and en_fn)
+    for h in n.get("children", []):
+        activar_wears(h, elegida, en_fn)
+
 def procesar(n, en_gloves=False):
     nom = n.get("name", "")
-    if nom == "Skins":
+    if nom in ("Skins", "Gloves"):
         n["enabled"] = True
     if nom == "Gloves":
-        n["enabled"] = True
         en_gloves = True
 
-    if en_gloves and (nom == bando_obj or re.search(rf"\b{bando_obj}\b", nom)) and "children" in n:
+    if en_gloves and nom in (bando_obj, f"{bando_obj} Gloves") and "children" in n:
         n["enabled"] = True
+        t_clean = re.sub(r'\s*\(.*?\)', '', tipo_guante).strip().lower().rstrip('s')
+
         for t_node in n["children"]:
             t_nom = t_node.get("name", "")
-            t_base = re.sub(r'\s*\(.*?\)', '', t_nom).strip().lower()
-            target_base = re.sub(r'\s*\(.*?\)', '', tipo_guante).strip().lower()
-            es_t = (t_base == target_base)
+            n_clean = re.sub(r'\s*\(.*?\)', '', t_nom).strip().lower().rstrip('s')
+            es_t = (t_clean == n_clean)
             t_node["enabled"] = bool(es_t)
 
             if es_t:
                 for h in t_node.get("children", []):
-                    if "all skins" not in h.get("name", "").lower():
+                    h_nom = h.get("name", "").lower()
+                    if "whiteout" in h_nom or "default" in h_nom:
+                        set_all(h, False)
+                    elif h.get("mode") == "local" or ".obj" in h_nom or "left ->" in h_nom or "right ->" in h_nom:
                         set_all(h, True)
-                    else:
+                    elif "all skins" in h_nom:
                         h["enabled"] = True
                         for sk in h.get("children", []):
-                            es_sk = (sk.get("name", "").strip().lower() == skin_obj.lower())
-                            set_all(sk, es_sk)
+                            activar_wears(sk, sk.get("name", "").strip().lower() == skin_obj.lower(), True)
+                    else:
+                        activar_wears(h, h.get("name", "").strip().lower() == skin_obj.lower(), True)
             else:
                 set_all(t_node, False)
         return True
@@ -58,6 +71,6 @@ def procesar(n, en_gloves=False):
 if any(procesar(r) for r in data.get("replacement_rules", [])):
     with open(json_path, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2)
-    print(f"LISTO! Activado {bando_obj} {tipo_guante} | {skin_obj} (todas las piezas + Modelos 3D).")
+    print(f"LISTO! Activado {bando_obj} -> {tipo_guante} | {skin_obj} ({desgaste_obj}).")
 else:
-    print(f"No se encontro '{tipo_guante}' en Gloves ({bando_obj}).")
+    print(f"No se encontro '{bando_obj}' en Gloves.")
