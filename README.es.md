@@ -144,7 +144,7 @@ Click any category below to expand and view the included weapons and skins.
 | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Bronze Elite</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Circuit</b></sub> | <img src="photos%20skins/1%20Freedom_139648329385254.png" width="240"><br><sub><b>Freedom</b></sub> |
 | :---: | :---: | :---: |
 | <img src="photos%20skins/1%20Hero%20of%20Hell_100704217101258.png" width="240"><br><sub><b>Hero of Hell</b></sub> | <img src="photos%20skins/1%20High%20Octane_94846790071504.png" width="240"><br><sub><b>High Octane</b></sub> | <img src="photos%20skins/3%20Lore_97248506057900.png" width="240"><br><sub><b>Lore</b></sub> |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Mercy</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Paranoia</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Permafrost</b></sub> |
+| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Mercy</b></sub> | <img src="photos%20skins/1%20Paranoia_97054421713962.png" width="240"><br><sub><b>Paranoia</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Permafrost</b></sub> |
 | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Punk</b></sub> | <img src="photos%20skins/1%20Racer8_116218659152633.png" width="240"><br><sub><b>Racer8</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Spectrum</b></sub> |
 | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Turbo</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Velocity</b></sub> |  |
 </details>
@@ -229,9 +229,9 @@ Click any category below to expand and view the included weapons and skins.
 
 | | | |
 | :---: | :---: | :---: |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Air Mail</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Daisies</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Ivory</b></sub> |
-| <img src="photos%20skins/1%20Midas_100609608112786.png" width="240"><br><sub><b>Midas</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Nailgun</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>NGRAM</b></sub> |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Parcel</b></sub> |  |  |
+| <img src="photos%20skins/1%20Air%20Mail_107845484577298.png" width="240"><br><sub><b>Air Mail</b></sub> | <img src="photos%20skins/1%20Daisies_96061304037175.png" width="240"><br><sub><b>Daisies</b></sub> | <img src="photos%20skins/1%20Ivory_72375282773597.png" width="240"><br><sub><b>Ivory</b></sub> |
+| <img src="photos%20skins/1%20Midas_100609608112786.png" width="240"><br><sub><b>Midas</b></sub> | <img src="photos%20skins/1%20Nailgun_98375349370592.png" width="240"><br><sub><b>Nailgun</b></sub> | <img src="photos%20skins/1%20NGRAM_125861412921368.png" width="240"><br><sub><b>NGRAM</b></sub> |
+| <img src="photos%20skins/1%20Parcel_126699127502520.png" width="240"><br><sub><b>Parcel</b></sub> |  |  |
 </details>
 
 <details>
@@ -241,9 +241,9 @@ Click any category below to expand and view the included weapons and skins.
 
 | | | |
 | :---: | :---: | :---: |
-| <img src="photos%20skins/1%20AnodizedRed_100809950300989.png" width="240"><br><sub><b>Anodized Red</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Canyon</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Choke Oil</b></sub> |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Classified</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Graffiti</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Hibiki</b></sub> |
-| <img src="photos%20skins/1%20High%20Octane_99133552349769.png" width="240"><br><sub><b>High Octane</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Paranoia</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Patina</b></sub> |
+| <img src="photos%20skins/1%20AnodizedRed_100809950300989.png" width="240"><br><sub><b>Anodized Red</b></sub> | <img src="photos%20skins/1%20Canyon_99598867872286.png" width="240"><br><sub><b>Canyon</b></sub> | <img src="photos%20skins/1%20Choke%20Oil_112442261177271.png" width="240"><br><sub><b>Choke Oil</b></sub> |
+| <img src="photos%20skins/1%20Classified_75959435584717.png" width="240"><br><sub><b>Classified</b></sub> | <img src="photos%20skins/1%20Graffiti_115242436485830.png" width="240"><br><sub><b>Graffiti</b></sub> | <img src="photos%20skins/1%20Hibiki_88274865357247.png" width="240"><br><sub><b>Hibiki</b></sub> |
+| <img src="photos%20skins/1%20High%20Octane_99133552349769.png" width="240"><br><sub><b>High Octane</b></sub> | <img src="photos%20skins/1%20Paranoia_97054421713962.png" width="240"><br><sub><b>Paranoia</b></sub> | <img src="photos%20skins/1%20Patina_123681460113782.png" width="240"><br><sub><b>Patina</b></sub> |
 | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>X-Ray</b></sub> | <img src="photos%20skins/1%20XRay_128454411389675.png" width="240"><br><sub><b>XRay</b></sub> |  |
 </details>
 
@@ -272,7 +272,7 @@ Click any category below to expand and view the included weapons and skins.
 
 | | | |
 | :---: | :---: | :---: |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Ambulance</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Vision7</b></sub> |  |
+| <img src="photos%20skins/1%20Ambulance_98251352738838.png" width="240"><br><sub><b>Ambulance</b></sub> | <img src="photos%20skins/1%20Vision7_84172197270302.png" width="240"><br><sub><b>Vision7</b></sub> |  |
 </details>
 
 <details>
@@ -282,8 +282,8 @@ Click any category below to expand and view the included weapons and skins.
 
 | | | |
 | :---: | :---: | :---: |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Frostbloom</b></sub> | <img src="photos%20skins/1%20FrostBloom_109875321300306.png" width="240"><br><sub><b>FrostBloom</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Noctiflora</b></sub> |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Rotary Power</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>The Jungle</b></sub> |  |
+| <img src="photos%20skins/1%20FrostBloom_109875321300306.png" width="240"><br><sub><b>Frostbloom</b></sub> | <img src="photos%20skins/1%20FrostBloom_109875321300306.png" width="240"><br><sub><b>FrostBloom</b></sub> | <img src="photos%20skins/1%20Noctiflora_83754236144122.png" width="240"><br><sub><b>Noctiflora</b></sub> |
+| <img src="photos%20skins/1%20Rotary%20Power_127898945501092.png" width="240"><br><sub><b>Rotary Power</b></sub> | <img src="photos%20skins/1%20The%20Jungle_111796127103879.png" width="240"><br><sub><b>The Jungle</b></sub> |  |
 </details>
 
 <details>
@@ -293,9 +293,9 @@ Click any category below to expand and view the included weapons and skins.
 
 | | | |
 | :---: | :---: | :---: |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Arctic Stripe</b></sub> | <img src="photos%20skins/1%20ArcticStripe_102178151292739.png" width="240"><br><sub><b>ArcticStripe</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Flutter</b></sub> |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Half+One</b></sub> | <img src="photos%20skins/1%20Half_One_70430062045206.png" width="240"><br><sub><b>Half_One</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Heat</b></sub> |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Huntsman</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Mecha</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Slime</b></sub> |
+| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Arctic Stripe</b></sub> | <img src="photos%20skins/1%20ArcticStripe_102178151292739.png" width="240"><br><sub><b>ArcticStripe</b></sub> | <img src="photos%20skins/1%20Flutter_126400338463515.png" width="240"><br><sub><b>Flutter</b></sub> |
+| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Half+One</b></sub> | <img src="photos%20skins/1%20Half_One_70430062045206.png" width="240"><br><sub><b>Half_One</b></sub> | <img src="photos%20skins/1%20Heat_113698208856050.png" width="240"><br><sub><b>Heat</b></sub> |
+| <img src="photos%20skins/1%20Huntsman_90684733872026.png" width="240"><br><sub><b>Huntsman</b></sub> | <img src="photos%20skins/1%20Mecha_100785277457236.png" width="240"><br><sub><b>Mecha</b></sub> | <img src="photos%20skins/1%20Slime_132890619125059.png" width="240"><br><sub><b>Slime</b></sub> |
 </details>
 
 <details>
@@ -314,8 +314,8 @@ Click any category below to expand and view the included weapons and skins.
 
 | | | |
 | :---: | :---: | :---: |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Abstract</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>BloxoBlasto</b></sub> | <img src="photos%20skins/1%20Koi_131064385117152.png" width="240"><br><sub><b>Koi</b></sub> |
-| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Lilies</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Office</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Splatter</b></sub> |
+| <img src="photos%20skins/1%20Abstract_97869926504409.png" width="240"><br><sub><b>Abstract</b></sub> | <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>BloxoBlasto</b></sub> | <img src="photos%20skins/1%20Koi_131064385117152.png" width="240"><br><sub><b>Koi</b></sub> |
+| <img src="photos%20skins/LINK_IMG" width="240"><br><sub><b>Lilies</b></sub> | <img src="photos%20skins/1%20Office_137653438110642.png" width="240"><br><sub><b>Office</b></sub> | <img src="photos%20skins/1%20Splatter_136361774676153.png" width="240"><br><sub><b>Splatter</b></sub> |
 | <img src="photos%20skins/1%20WhiteLily_81875167939536.png" width="240"><br><sub><b>WhiteLily</b></sub> |  |  |
 </details>
 
