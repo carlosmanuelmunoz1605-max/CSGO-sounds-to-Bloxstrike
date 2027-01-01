@@ -706,3 +706,8 @@ Download the latest pack from the **[Releases](../../releases)** tab on the righ
 ## 🙌 Créditos
 
 * **[MrSturdy](https://discord.com/users/1224658546705305663)** (`iskwhattoputhere9090`)
+
+---
+
+## 📖 Instalación / Tutorial
+
