@@ -1,10 +1,10 @@
 <div align="center">
 
-🌐 **Language:** **English** | [English](README.md)
+🌐 **Idioma: [English](README.md) | **Español**
 
-# 🎨 CS:GO Pack for BloxStrike
+# 🎨 Pack de CS:GO para BloxStrike
 
-**A complete CS:GO modpack for Roblox BloxStrike — includes weapon & death sounds, custom skyboxes, and skins for rifles, pistols, SMGs, heavy weapons, knives, and gloves.**
+**Un modpack completo de CS:GO para Roblox BloxStrike — incluye sonidos de armas y muerte, cielos personalizados y skins para rifles, pistolas, subfusiles, armas pesadas, cuchillos y guantes.**
 
 ![Made for Fleasion](https://img.shields.io/badge/made%20for-Fleasion-6f42c1)
 ![Game BloxStrike](https://img.shields.io/badge/game-BloxStrike-0969da)
@@ -14,16 +14,16 @@
 
 ---
 
-## 📦 Pack Overview
-* **Game:** Exclusively designed for **BloxStrike** (Roblox).
-* **Audio:** Full *Counter-Strike: Global Offensive* (CS:GO) weapon and death sound effects.
-* **Environment:** Custom skyboxes.
-* **Weaponry:** Skins included for rifles, pistols, SMGs, heavy weapons, knives, and gloves.
-* **Requirements:** Requires **Fleasion** on **Windows** or **macOS** (will not work without it).
+## 📦 Descripción del Pack
+* **Juego:** Diseñado exclusivamente para **BloxStrike** (Roblox).
+* **Audio:** Efectos de sonido completos de armas y muerte de *Counter-Strike: Global Offensive* (CS:GO).
+* **Entorno:** Cielos personalizados (skyboxes).
+* **Armamento:** Skins incluidas para rifles, pistolas, subfusiles, armas pesadas, cuchillos y guantes.
+* **Requisitos:** Requiere **Fleasion** en **Windows** o **macOS** (no funcionará sin él).
 
 ---
 
-## 🔫 Showcase: Weapons, Gloves & Skyboxes
+## 🔫 Galería: Armas, Guantes y Cielos
 
 Click any category below to expand and view the included weapons and skins.
 
@@ -684,5 +684,5 @@ Click any category below to expand and view the included weapons and skins.
 
 ---
 
-## 📥 Descargar
-Descargar the latest pack from the **[Releases](../../releases)** tab on the right side of this repository.
+## 📥 Download
+Download the latest pack from the **[Releases](../../releases)** tab on the right side of this repository.
