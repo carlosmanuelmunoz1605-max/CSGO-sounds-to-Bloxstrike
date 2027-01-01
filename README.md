@@ -686,3 +686,9 @@ Click any category below to expand and view the included weapons and skins.
 
 ## 📥 Download
 Download the latest pack from the **[Releases](../../releases)** tab on the right side of this repository.
+
+---
+
+## 🙌 Credits
+
+* **[MrSturdy](https://discord.com/users/1224658546705305663)** (`iskwhattoputhere9090`)
