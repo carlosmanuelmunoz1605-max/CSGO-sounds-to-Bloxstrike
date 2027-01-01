@@ -142,11 +142,11 @@ Click any category below to expand and view the included weapons and skins.
 
 | | | |
 | :---: | :---: | :---: |
-| <img src="photos%20skins/r_2118766003.png" width="240"><br><sub><b>Bronze Elite</b></sub> | <img src="photos%20skins/r_2118766003.png" width="240"><br><sub><b>Circuit</b></sub> | <img src="photos%20skins/1%20Freedom_139648329385254.png" width="240"><br><sub><b>Freedom</b></sub> |
-| <img src="photos%20skins/1%20Hero%20of%20Hell_130928024717602.png" width="240"><br><sub><b>Hero of Hell</b></sub> | <img src="photos%20skins/1%20High%20Octane_136112070369501.png" width="240"><br><sub><b>High Octane</b></sub> | <img src="photos%20skins/3%20Lore_97248506057900.png" width="240"><br><sub><b>Lore</b></sub> |
-| <img src="photos%20skins/r_2118766003.png" width="240"><br><sub><b>Mercy</b></sub> | <img src="photos%20skins/1%20Paranoia_97054421713962.png" width="240"><br><sub><b>Paranoia</b></sub> | <img src="photos%20skins/1%20PermaFrost_119477576365240.png" width="240"><br><sub><b>Permafrost</b></sub> |
-| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Punk</b></sub> | <img src="photos%20skins/1%20Racer8_116218659152633.png" width="240"><br><sub><b>Racer8</b></sub> | <img src="photos%20skins/r_2118766003.png" width="240"><br><sub><b>Spectrum</b></sub> |
-| <img src="photos%20skins/r_2118766003.png" width="240"><br><sub><b>Turbo</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Velocity</b></sub> |  |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Bronze Elite</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Circuit</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Freedom</b></sub> |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Hero of Hell</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>High Octane</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Lore</b></sub> |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Mercy</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Paranoia</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Permafrost</b></sub> |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Punk</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Racer8</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Spectrum</b></sub> |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Turbo</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Velocity</b></sub> |  |
 
 </details>
 
@@ -155,8 +155,8 @@ Click any category below to expand and view the included weapons and skins.
 
 | | | |
 | :---: | :---: | :---: |
-| <img src="photos%20skins/r_2118766003.png" width="240"><br><sub><b>Choking Hazard</b></sub> | <sub><b>Gilded</b></sub> | <sub><b>Inked</b></sub> |
-| <img src="photos%20skins/r_2118766003.png" width="240"><br><sub><b>Overclock</b></sub> | <img src="photos%20skins/1%20Tension_115462193206399.png" width="240"><br><sub><b>Tension</b></sub> | <img src="photos%20skins/r_2118766003.png" width="240"><br><sub><b>Vernal</b></sub> |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Choking Hazard</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Gilded</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Inked</b></sub> |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Overclock</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Tension</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Vernal</b></sub> |
 
 </details>
 
@@ -165,8 +165,8 @@ Click any category below to expand and view the included weapons and skins.
 
 | | | |
 | :---: | :---: | :---: |
-| <img src="photos%20skins/r_2118766003.png" width="240"><br><sub><b>Control</b></sub> | <sub><b>Icecap</b></sub> | <sub><b>Mk II</b></sub> |
-| <img src="photos%20skins/r_2118766003.png" width="240"><br><sub><b>NoMercy</b></sub> | <img src="photos%20skins/1%20XRay_128454411389675.png" width="240"><br><sub><b>X-Ray</b></sub> |  |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Control</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Icecap</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Mk II</b></sub> |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>NoMercy</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>X-Ray</b></sub> |  |
 
 </details>
 
@@ -175,9 +175,9 @@ Click any category below to expand and view the included weapons and skins.
 
 | | | |
 | :---: | :---: | :---: |
-| <img src="photos%20skins/1%20Aurora_119347012284483.png" width="240"><br><sub><b>Aurora</b></sub> | <img src="photos%20skins/r_2118766003.png" width="240"><br><sub><b>Broken Tv</b></sub> | <sub><b>Canvas</b></sub> |
-| <img src="photos%20skins/1%20Fade_110019397326515.png" width="240"><br><sub><b>Fade</b></sub> | <sub><b>Fuji</b></sub> | <img src="photos%20skins/1%20Hero%20of%20Hell_130928024717602.png" width="240"><br><sub><b>Hero of Hell</b></sub> |
-| <img src="photos%20skins/1%20Midas_126943923949394.png" width="240"><br><sub><b>Midas</b></sub> | <img src="photos%20skins/1%20PinPoint_105293566332593.png" width="240"><br><sub><b>PinPoint</b></sub> | <img src="photos%20skins/r_2118766003.png" width="240"><br><sub><b>Yurei</b></sub> |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Aurora</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Broken Tv</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Canvas</b></sub> |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Fade</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Fuji</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Hero of Hell</b></sub> |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Midas</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>PinPoint</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Yurei</b></sub> |
 
 </details>
 
@@ -186,8 +186,8 @@ Click any category below to expand and view the included weapons and skins.
 
 | | | |
 | :---: | :---: | :---: |
-| <sub><b>B-250</b></sub> | <img src="photos%20skins/r_2118766003.png" width="240"><br><sub><b>Frutiger Aero</b></sub> | <sub><b>Glacial</b></sub> |
-| <img src="photos%20skins/1%20Mindspill_120468688778662.png" width="240"><br><sub><b>Mindspill</b></sub> | <sub><b>Pulse</b></sub> | <sub><b>Zen</b></sub> |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>B-250</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Frutiger Aero</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Glacial</b></sub> |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Mindspill</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Pulse</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Zen</b></sub> |
 
 </details>
 
@@ -196,8 +196,8 @@ Click any category below to expand and view the included weapons and skins.
 
 | | | |
 | :---: | :---: | :---: |
-| <sub><b>Bloody8</b></sub> | <img src="photos%20skins/1%20Heat_113698208856050.png" width="240"><br><sub><b>Heatseeka</b></sub> | <img src="photos%20skins/r_2118766003.png" width="240"><br><sub><b>Regalia</b></sub> |
-| <img src="photos%20skins/r_2118766003.png" width="240"><br><sub><b>Warui</b></sub> |  |  |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Bloody8</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Heatseeka</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Regalia</b></sub> |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Warui</b></sub> |  |  |
 
 </details>
 
@@ -206,9 +206,9 @@ Click any category below to expand and view the included weapons and skins.
 
 | | | |
 | :---: | :---: | :---: |
-| <img src="photos%20skins/1%20Doodle_104753424317286.png" width="240"><br><sub><b>Doodle</b></sub> | <sub><b>Medal.tv</b></sub> | <img src="photos%20skins/r_2118766003.png" width="240"><br><sub><b>Monarch</b></sub> |
-| <img src="photos%20skins/r_2118766003.png" width="240"><br><sub><b>Striker</b></sub> | <sub><b>Timeless</b></sub> | <img src="photos%20skins/r_2118766003.png" width="240"><br><sub><b>Trajectory</b></sub> |
-| <sub><b>Vice</b></sub> |  |  |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Doodle</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Medal.tv</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Monarch</b></sub> |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Striker</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Timeless</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Trajectory</b></sub> |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Vice</b></sub> |  |  |
 
 </details>
 
@@ -217,9 +217,9 @@ Click any category below to expand and view the included weapons and skins.
 
 | | | |
 | :---: | :---: | :---: |
-| <sub><b>Ajax</b></sub> | <img src="photos%20skins/1%20Heat_113698208856050.png" width="240"><br><sub><b>Heated</b></sub> | <img src="photos%20skins/1%20Luminex_91575659979849.png" width="240"><br><sub><b>Luminex</b></sub> |
-| <sub><b>SpecOps</b></sub> | <img src="photos%20skins/1%20SuperSoaked_92355344149162.png" width="240"><br><sub><b>SuperSoaked</b></sub> | <img src="photos%20skins/1%20Tekko_136544769697340.png" width="240"><br><sub><b>Tekko</b></sub> |
-| <img src="photos%20skins/r_2118766003.png" width="240"><br><sub><b>Tora</b></sub> | <img src="photos%20skins/1%20WinterGreen_71945038229944.png" width="240"><br><sub><b>Wintergreen</b></sub> |  |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Ajax</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Heated</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Luminex</b></sub> |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>SpecOps</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>SuperSoaked</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Tekko</b></sub> |
+| <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Tora</b></sub> | <i>Lo lamentamos, imagen no disponible</i><br><sub><b>Wintergreen</b></sub> |  |
 
 </details>
 
