@@ -2,11 +2,9 @@ import json, os, re, sys
 
 sys.setrecursionlimit(5000)
 
-arma_obj = "T Default Gloves"
+tipo_guante = "T Default Gloves"
 skin_obj = "Skin 2"
 bando_obj = "T"
-es_cuchillo = "0"
-desgaste_obj = "Factory New"
 
 paths = [
     os.path.expanduser("~/Library/Application Support/FleasionNT/configs/Bloxstrike.json"),
@@ -21,49 +19,31 @@ if not json_path:
 with open(json_path, "r", encoding="utf-8") as f:
     data = json.load(f)
 
-def es_sonido(n):
-    return n.get("local_path", "").lower().endswith((".wav", ".mp3", ".ogg"))
-
-def activar_arbol(n, activar, elegida, en_fn=True):
-    if es_sonido(n):
-        return
-    nom = n.get("name", "")
-    if re.search(r"Factory New|Minimal Wear|Field-Tested|Well-Worn|Battle-Scarred", nom):
-        en_fn = (desgaste_obj in nom)
-    n["enabled"] = bool(activar and elegida and en_fn)
+def set_all(n, val):
+    n["enabled"] = bool(val)
     for h in n.get("children", []):
-        activar_arbol(h, activar, elegida, en_fn)
+        set_all(h, val)
 
-def buscar_arma(n, bando=""):
+def procesar(n, bando="", en_skins=False, en_gloves=False):
     nom = n.get("name", "")
-    if nom == "CT" or re.search(r"\bCT\b", nom): bando = "CT"
-    elif nom == "T" or re.search(r"\bT\b", nom): bando = "T"
+    if nom == "Skins": en_skins = True
+    if en_skins and nom == "Gloves": en_gloves = True
+    if en_gloves and (nom == "CT" or re.search(r"\bCT\b", nom)): bando = "CT"
+    elif en_gloves and (nom == "T" or re.search(r"\bT\b", nom)): bando = "T"
 
-    if es_cuchillo == "1" and nom == f"{bando_obj} Knife (MODEL)":
-        m_name = re.sub(r" Knife$", "", arma_obj)
-        for m in n.get("children", []):
-            if m.get("name", "").startswith(f"{bando_obj} Knife ->"):
-                m["enabled"] = (m_name in m.get("name", ""))
-
-    ok_bando = (bando_obj == "" or bando == bando_obj)
-    if ok_bando and (nom == arma_obj or arma_obj in nom) and "(MODEL)" not in nom and "children" in n:
+    if en_gloves and bando == bando_obj and (tipo_guante.lower() in nom.lower()) and "children" in n:
         n["enabled"] = True
-        for h in n["children"]:
-            if h.get("name") == "All Skins (by wear)":
-                h["enabled"] = True
-                for skin in h.get("children", []):
-                    activar_arbol(skin, True, skin_obj.lower() in skin.get("name", "").lower(), True)
-            else:
-                activar_arbol(h, True, skin_obj.lower() in h.get("name", "").lower(), True)
+        for sk in n["children"]:
+            es_sk = (skin_obj.lower() in sk.get("name", "").lower())
+            set_all(sk, es_sk)
         return True
-    for h in n.get("children", []):
-        if buscar_arma(h, bando): return True
-    return False
 
-ok = any(buscar_arma(r, "") for r in data.get("replacement_rules", []))
+    return any(procesar(h, bando, en_skins, en_gloves) for h in n.get("children", []))
+
+ok = any(procesar(r) for r in data.get("replacement_rules", []))
 if ok:
     with open(json_path, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2)
-    print(f"LISTO! Activado {bando_obj} {arma_obj} | {skin_obj} ({desgaste_obj}).")
+    print(f"LISTO! Activado {bando_obj} {tipo_guante} | {skin_obj}.")
 else:
-    print(f"No se encontro '{arma_obj}' en Bloxstrike.json")
+    print(f"No se encontro '{tipo_guante}' en Skins > Gloves.")
