@@ -37,7 +37,7 @@ Click any category below to expand and view the included weapons and skins.
 
 
 
-| <img src="photos%20skins/1%20Aniki_83000635050744.png" width="240"><br><sub><b>Aniki</b></sub> | <img src="photos%20skins/3%20Lore_97248506057900.png" width="240"><br><sub><b>Lore</b></sub> | <img src="photos%20skins/1%20Luminex_91575659979849.png" width="240"><br><sub><b>Luminex</b></sub> |
+| <img src="photos%20skins/1%20Aniki_83000635050744.png" width="240"><br><sub><b>Aniki</b></sub> | <img src="photos%20skins/AK47_Lore.png" width="240"><br><sub><b>Lore</b></sub> | <img src="photos%20skins/1%20Luminex_91575659979849.png" width="240"><br><sub><b>Luminex</b></sub> |
 | :---: | :---: | :---: |
 | <img src="photos%20skins/1%20Midas_126943923949394.png" width="240"><br><sub><b>Midas</b></sub> | <img src="photos%20skins/1%20PinPoint_78237429638206.png" width="240"><br><sub><b>PinPoint</b></sub> | <img src="photos%20skins/1%20Rebellion_121791965444830.png" width="240"><br><sub><b>Rebellion</b></sub> |
 | <img src="photos%20skins/1%20Red%20Baron_101540917675426.png" width="240"><br><sub><b>Red Baron</b></sub> | <img src="photos%20skins/Factory%20New%20Sakura_118393450198241.png" width="240"><br><sub><b>Sakura</b></sub> | <img src="photos%20skins/1%20Sovapid_107189618281343.png" width="240"><br><sub><b>Sovapid</b></sub> |
