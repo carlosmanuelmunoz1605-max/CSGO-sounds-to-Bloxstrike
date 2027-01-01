@@ -33,7 +33,7 @@ Click any category below to expand and view the included weapons and skins.
 <blockquote>
 
 <details>
-<summary><b>AK-47</b> (9 skins)</summary>
+<summary><b>AK-47</b> (127 skins)</summary>
 
 
 
