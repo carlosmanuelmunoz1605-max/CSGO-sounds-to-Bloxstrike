@@ -564,9 +564,124 @@ Click any category below to expand and view the included weapons and skins.
 </details>
 
 <details>
-<summary><b>Gloves</b> (0 skins)</summary>
+<summary><b>Gloves</b> (84 skins)</summary>
 
 <blockquote>
+
+<details>
+<summary><b>CT</b></summary>
+
+<blockquote>
+
+<details>
+<summary><b>Driver Gloves</b> (10 skins)</summary>
+
+| | | |
+| :---: | :---: | :---: |
+| <i>Sorry, image not available</i><br><sub><b>Cardinal</b></sub> | <i>Sorry, image not available</i><br><sub><b>Cardinal Weave</b></sub> | <i>Sorry, image not available</i><br><sub><b>Cobra</b></sub> |
+| <i>Sorry, image not available</i><br><sub><b>Gator</b></sub> | <i>Sorry, image not available</i><br><sub><b>Leopard</b></sub> | <i>Sorry, image not available</i><br><sub><b>Midnight Weave</b></sub> |
+| <i>Sorry, image not available</i><br><sub><b>Nomad</b></sub> | <i>Sorry, image not available</i><br><sub><b>Snow Leopard</b></sub> | <i>Sorry, image not available</i><br><sub><b>Tartan</b></sub> |
+| <i>Sorry, image not available</i><br><sub><b>Tuxedo</b></sub> |  |  |
+
+</details>
+
+<details>
+<summary><b>Hand Wraps</b> (10 skins)</summary>
+
+| | | |
+| :---: | :---: | :---: |
+| <i>Sorry, image not available</i><br><sub><b>Aztec</b></sub> | <i>Sorry, image not available</i><br><sub><b>Bandage</b></sub> | <i>Sorry, image not available</i><br><sub><b>Camouflage</b></sub> |
+| <i>Sorry, image not available</i><br><sub><b>Carpet</b></sub> | <i>Sorry, image not available</i><br><sub><b>Checkers</b></sub> | <i>Sorry, image not available</i><br><sub><b>Crime Scene</b></sub> |
+| <i>Sorry, image not available</i><br><sub><b>Hunter</b></sub> | <i>Sorry, image not available</i><br><sub><b>Meander</b></sub> | <i>Sorry, image not available</i><br><sub><b>Snakeskin</b></sub> |
+| <i>Sorry, image not available</i><br><sub><b>Taped</b></sub> |  |  |
+
+</details>
+
+<details>
+<summary><b>Operator Gloves</b> (10 skins)</summary>
+
+| | | |
+| :---: | :---: | :---: |
+| <i>Sorry, image not available</i><br><sub><b>Agent</b></sub> | <i>Sorry, image not available</i><br><sub><b>Amber Fade</b></sub> | <i>Sorry, image not available</i><br><sub><b>Black Widow</b></sub> |
+| <i>Sorry, image not available</i><br><sub><b>Bumblebee</b></sub> | <i>Sorry, image not available</i><br><sub><b>Emerald Widow</b></sub> | <i>Sorry, image not available</i><br><sub><b>Fade</b></sub> |
+| <i>Sorry, image not available</i><br><sub><b>Hellwire</b></sub> | <i>Sorry, image not available</i><br><sub><b>Hunter</b></sub> | <i>Sorry, image not available</i><br><sub><b>Reinforced</b></sub> |
+| <i>Sorry, image not available</i><br><sub><b>Smoke</b></sub> |  |  |
+
+</details>
+
+<details>
+<summary><b>Sport Gloves</b> (11 skins)</summary>
+
+| | | |
+| :---: | :---: | :---: |
+| <i>Sorry, image not available</i><br><sub><b>Blackout</b></sub> | <i>Sorry, image not available</i><br><sub><b>Bumblebee</b></sub> | <i>Sorry, image not available</i><br><sub><b>Dune</b></sub> |
+| <i>Sorry, image not available</i><br><sub><b>Freshmint</b></sub> | <i>Sorry, image not available</i><br><sub><b>Hunter</b></sub> | <i>Sorry, image not available</i><br><sub><b>Imperial</b></sub> |
+| <i>Sorry, image not available</i><br><sub><b>Labyrinth</b></sub> | <i>Sorry, image not available</i><br><sub><b>Malibu</b></sub> | <i>Sorry, image not available</i><br><sub><b>Racer</b></sub> |
+| <i>Sorry, image not available</i><br><sub><b>The Ambassador</b></sub> | <i>Sorry, image not available</i><br><sub><b>Tidal</b></sub> |  |
+
+</details>
+
+</blockquote>
+
+</details>
+
+<details>
+<summary><b>T</b></summary>
+
+<blockquote>
+
+<details>
+<summary><b>Driver Gloves</b> (10 skins)</summary>
+
+| | | |
+| :---: | :---: | :---: |
+| <i>Sorry, image not available</i><br><sub><b>Cardinal</b></sub> | <i>Sorry, image not available</i><br><sub><b>Cardinal Weave</b></sub> | <i>Sorry, image not available</i><br><sub><b>Cobra</b></sub> |
+| <i>Sorry, image not available</i><br><sub><b>Gator</b></sub> | <i>Sorry, image not available</i><br><sub><b>Leopard</b></sub> | <i>Sorry, image not available</i><br><sub><b>Midnight Weave</b></sub> |
+| <i>Sorry, image not available</i><br><sub><b>Nomad</b></sub> | <i>Sorry, image not available</i><br><sub><b>Snow Leopard</b></sub> | <i>Sorry, image not available</i><br><sub><b>Tartan</b></sub> |
+| <i>Sorry, image not available</i><br><sub><b>Tuxedo</b></sub> |  |  |
+
+</details>
+
+<details>
+<summary><b>Hand Wraps</b> (10 skins)</summary>
+
+| | | |
+| :---: | :---: | :---: |
+| <i>Sorry, image not available</i><br><sub><b>Aztec</b></sub> | <i>Sorry, image not available</i><br><sub><b>Bandage</b></sub> | <i>Sorry, image not available</i><br><sub><b>Camouflage</b></sub> |
+| <i>Sorry, image not available</i><br><sub><b>Carpet</b></sub> | <i>Sorry, image not available</i><br><sub><b>Checkers</b></sub> | <i>Sorry, image not available</i><br><sub><b>Crime Scene</b></sub> |
+| <i>Sorry, image not available</i><br><sub><b>Hunter</b></sub> | <i>Sorry, image not available</i><br><sub><b>Meander</b></sub> | <i>Sorry, image not available</i><br><sub><b>Snakeskin</b></sub> |
+| <i>Sorry, image not available</i><br><sub><b>Taped</b></sub> |  |  |
+
+</details>
+
+<details>
+<summary><b>Operator Gloves</b> (10 skins)</summary>
+
+| | | |
+| :---: | :---: | :---: |
+| <i>Sorry, image not available</i><br><sub><b>Agent</b></sub> | <i>Sorry, image not available</i><br><sub><b>Amber Fade</b></sub> | <i>Sorry, image not available</i><br><sub><b>Black Widow</b></sub> |
+| <i>Sorry, image not available</i><br><sub><b>Bumblebee</b></sub> | <i>Sorry, image not available</i><br><sub><b>Emerald Widow</b></sub> | <i>Sorry, image not available</i><br><sub><b>Fade</b></sub> |
+| <i>Sorry, image not available</i><br><sub><b>Hellwire</b></sub> | <i>Sorry, image not available</i><br><sub><b>Hunter</b></sub> | <i>Sorry, image not available</i><br><sub><b>Reinforced</b></sub> |
+| <i>Sorry, image not available</i><br><sub><b>Smoke</b></sub> |  |  |
+
+</details>
+
+<details>
+<summary><b>Sport Gloves</b> (13 skins)</summary>
+
+| | | |
+| :---: | :---: | :---: |
+| <i>Sorry, image not available</i><br><sub><b>Blackout</b></sub> | <i>Sorry, image not available</i><br><sub><b>Bumblebee</b></sub> | <i>Sorry, image not available</i><br><sub><b>Dune</b></sub> |
+| <i>Sorry, image not available</i><br><sub><b>Freshmint</b></sub> | <i>Sorry, image not available</i><br><sub><b>Hunter</b></sub> | <i>Sorry, image not available</i><br><sub><b>Imperial</b></sub> |
+| <i>Sorry, image not available</i><br><sub><b>Kimura</b></sub> | <i>Sorry, image not available</i><br><sub><b>Labyrinth</b></sub> | <i>Sorry, image not available</i><br><sub><b>Malibu</b></sub> |
+| <i>Sorry, image not available</i><br><sub><b>Racer</b></sub> | <i>Sorry, image not available</i><br><sub><b>SILVER SPORTS</b></sub> | <i>Sorry, image not available</i><br><sub><b>The Ambassador</b></sub> |
+| <i>Sorry, image not available</i><br><sub><b>Tidal</b></sub> |  |  |
+
+</details>
+
+</blockquote>
+
+</details>
 
 </blockquote>
 
