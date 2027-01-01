@@ -31,7 +31,7 @@ while ($i -lt $lines.Count) {
 
         if ($stack.Contains("CT Knife (MODEL)") -and $nodoNom.Contains("karambit")) { $targetObj = "karambit_ct.obj" }
         elseif ($stack.Contains("T Knife (MODEL)") -and $nodoNom.Contains("karambit")) { $targetObj = "karambit_t.obj" }
-        elseif ($stack.Contains("CT Gloves") -or $stack.Contains("T Gloves")) {
+        elseif ($stack.Contains("Gloves")) {
             $lado = if ($nodoNom.Contains("left")) { "left" } elseif ($nodoNom.Contains("right")) { "right" } else { "" }
             if ($lado -ne "") {
                 if ($nodoNom.Contains("driver")) { $targetObj = "driver_${lado}_fit.obj" }
@@ -79,7 +79,7 @@ while ($i -lt $lines.Count) {
 
 if ($actualizados -gt 0) {
     [System.IO.File]::WriteAllLines($jsonPath, $out, [System.Text.UTF8Encoding]::new($false))
-    Write-Host "LISTO! Se configuraron $actualizados modelos 3D (.obj) en modo Local desde: $objFolder" -ForegroundColor Green
+    Write-Host "LISTO! Se actualizaron $actualizados modelos 3D (.obj) de cuchillos y guantes (CT y T)." -ForegroundColor Green
 } else {
     Write-Host "AVISO: No se encontraron archivos .obj en $objFolder" -ForegroundColor Yellow
 }

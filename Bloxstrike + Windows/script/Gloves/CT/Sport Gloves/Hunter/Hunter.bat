@@ -1,5 +1,5 @@
 @echo off
-title Equipar CT Sport Gloves - Hunter (Factory New)
+title Equipar CT Sport Gloves (COMPLETE) - Hunter
 powershell -NoProfile -ExecutionPolicy Bypass -Command "$c = (Get-Content -LiteralPath '%~f0' | Select-Object -Skip 6) -join [Environment]::NewLine; Invoke-Expression $c"
 pause
 exit /b
@@ -7,7 +7,6 @@ exit /b
 $armaObjetivo = "Sport Gloves (COMPLETE)"
 $skinObjetivo = "Hunter"
 $bandoObjetivo = "CT"
-$desgasteObjetivo = "Factory New"
 $jsonPath = "$env:LOCALAPPDATA\FleasionNT\configs\Bloxstrike.json"
 if (-not (Test-Path $jsonPath)) { Write-Host "ERROR: No se encontro $jsonPath" -ForegroundColor Red; exit 1 }
 
@@ -28,42 +27,26 @@ for ($i = 0; $i -lt $lines.Length; $i++) {
     }
 
     if ($line.Contains('"enabled"') -and ($stack -contains "Gloves")) {
-        $idxGloves = $stack.IndexOf("Gloves")
-        if ($idxGloves + 1 -lt $stack.Count -and $stack[$idxGloves + 1] -match "\b$bandoObjetivo\b") {
-            if ($idxGloves + 2 -lt $stack.Count) {
-                $tipoNode = $stack[$idxGloves + 2]
-                $esTipoElegido = ($tipoNode -eq $armaObjetivo -or $tipoNode.Contains($armaObjetivo))
-
-                if (-not $esTipoElegido) {
-                    $line = $line -replace '"enabled"\s*:\s*(true|false)', '"enabled": false'
+        $idxG = $stack.IndexOf("Gloves")
+        if ($idxG + 1 -lt $stack.Count -and $stack[$idxG + 1] -match "\b$bandoObjetivo\b" -and $idxG + 2 -lt $stack.Count) {
+            $tNode = $stack[$idxG + 2]
+            $esT = ($tNode -eq $armaObjetivo -or $tNode.Contains($armaObjetivo))
+            if (-not $esT) {
+                $line = $line -replace '"enabled"\s*:\s*(true|false)', '"enabled": false'
+                $modificados++
+            } elseif ($idxG + 3 -ge $stack.Count) {
+                $line = $line -replace '"enabled"\s*:\s*(true|false)', '"enabled": true'
+                $modificados++
+            } else {
+                $sub1 = $stack[$idxG + 3]
+                if ($sub1 -notmatch 'All Skins') {
+                    $line = $line -replace '"enabled"\s*:\s*(true|false)', '"enabled": true'
                     $modificados++
-                }
-                else {
-                    if ($idxGloves + 3 -ge $stack.Count) {
-                        $line = $line -replace '"enabled"\s*:\s*(true|false)', '"enabled": true'
-                        $modificados++
-                    }
-                    else {
-                        $sub1 = $stack[$idxGloves + 3]
-                        if ($sub1 -ne "All Skins (by wear)") {
-                            $line = $line -replace '"enabled"\s*:\s*(true|false)', '"enabled": true'
-                            $modificados++
-                        }
-                        elseif ($idxGloves + 4 -lt $stack.Count) {
-                            $skNode = $stack[$idxGloves + 4]
-                            $esSk = ($skNode.IndexOf($skinObjetivo, [System.StringComparison]::OrdinalIgnoreCase) -ge 0)
-                            $wearNode = if ($idxGloves + 5 -lt $stack.Count) { $stack[$idxGloves + 5] } else { "" }
-
-                            if ($wearNode -eq "") {
-                                $val = if ($esSk) { "true" } else { "false" }
-                            } else {
-                                $esFN = ($wearNode.IndexOf($desgasteObjetivo, [System.StringComparison]::OrdinalIgnoreCase) -ge 0)
-                                $val = if ($esSk -and $esFN) { "true" } else { "false" }
-                            }
-                            $line = $line -replace '"enabled"\s*:\s*(true|false)', "`"enabled`": $val"
-                            $modificados++
-                        }
-                    }
+                } elseif ($idxG + 4 -lt $stack.Count) {
+                    $skNode = $stack[$idxG + 4]
+                    $val = if ($skNode.IndexOf($skinObjetivo, [System.StringComparison]::OrdinalIgnoreCase) -ge 0) { "true" } else { "false" }
+                    $line = $line -replace '"enabled"\s*:\s*(true|false)', "`"enabled`": $val"
+                    $modificados++
                 }
             }
         }
@@ -75,7 +58,7 @@ for ($i = 0; $i -lt $lines.Length; $i++) {
 
 if ($modificados -gt 0) {
     [System.IO.File]::WriteAllLines($jsonPath, $out, [System.Text.UTF8Encoding]::new($false))
-    Write-Host "LISTO! Activado $bandoObjetivo $armaObjetivo | $skinObjetivo ($desgasteObjetivo) ($modificados reglas)." -ForegroundColor Green
+    Write-Host "LISTO! Activado $bandoObjetivo $armaObjetivo | $skinObjetivo ($modificados reglas)." -ForegroundColor Green
 } else {
     Write-Host "No se encontro '$armaObjetivo' en Gloves ($bandoObjetivo)." -ForegroundColor Yellow
 }
