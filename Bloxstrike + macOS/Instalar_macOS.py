@@ -1,6 +1,8 @@
-import json, os, shutil, zipfile
+import json, os, shutil, sys
 
+sys.setrecursionlimit(5000)
 base_dir = os.path.dirname(os.path.abspath(__file__))
+parent_dir = os.path.dirname(base_dir)
 
 cfg_candidates = [
     os.path.expanduser("~/Library/Application Support/FleasionNT/configs"),
@@ -8,33 +10,29 @@ cfg_candidates = [
     os.path.expanduser("~/Downloads/fleasion")
 ]
 cfg_dir = next((p for p in cfg_candidates if os.path.exists(p)), cfg_candidates[0])
-os.makedirs(cfg_dir, exist_ok=True)
-
-w_src = os.path.join(base_dir, "weapons")
-w_zip = os.path.join(base_dir, "weapons.zip")
-if not os.path.exists(w_src) and os.path.exists(w_zip):
-    print("Extrayendo weapons.zip...")
-    with zipfile.ZipFile(w_zip, "r") as z:
-        z.extractall(base_dir)
-
-if not os.path.exists(w_src):
-    print("ERROR: No se encontro la carpeta 'weapons' junto a Instalar_macOS.py")
-    exit(1)
-
 w_dst = os.path.join(cfg_dir, "weapons")
-if os.path.exists(w_dst):
-    shutil.rmtree(w_dst)
-shutil.copytree(w_src, w_dst)
-print(f"Sonidos copiados a: {w_dst}")
+os.makedirs(w_dst, exist_ok=True)
+
+w_candidates = [
+    os.path.join(base_dir, "weapon sounds"),
+    os.path.join(base_dir, "weapons"),
+    os.path.join(parent_dir, "weapon sounds"),
+    os.path.join(parent_dir, "weapons")
+]
+w_src = next((p for p in w_candidates if os.path.isdir(p)), None)
+if not w_src:
+    print("ERROR: No se encontro la carpeta 'weapon sounds'.")
+    sys.exit(1)
+
+shutil.copytree(w_src, w_dst, dirs_exist_ok=True)
+print(f"Sonidos copiados desde '{w_src}' hacia '{w_dst}'")
 
 json_files = [f for f in os.listdir(base_dir) if f.endswith(".json")]
 if not json_files:
-    print("ERROR: No se encontro ningun archivo .json base en 'Bloxstrike + macOS'")
-    exit(1)
+    print("ERROR: No se encontro ningun archivo .json base junto a Instalar_macOS.py")
+    sys.exit(1)
 
 src_json = os.path.join(base_dir, json_files[0])
-print(f"Vinculando sonidos en {json_files[0]}...")
-
 with open(src_json, "r", encoding="utf-8") as f:
     data = json.load(f)
 
@@ -93,8 +91,7 @@ acciones = [
 
 def buscar_local(carpeta, pistas):
     ruta = os.path.join(w_dst, carpeta)
-    if not os.path.isdir(ruta):
-        return None
+    if not os.path.isdir(ruta): return None
     files = sorted(f for f in os.listdir(ruta) if f.lower().endswith((".mp3", ".ogg", ".wav")))
     for p in pistas:
         for fn in files:
@@ -106,18 +103,13 @@ total = 0
 def procesar(nodo, arma=None, en_anim=False, en_skins=False):
     global total
     nl = nodo.get("name", "").lower()
-    if "anim" in nl:
-        en_anim = True
-    if nl == "skins":
-        en_skins = True
-    if en_anim or en_skins:
-        return
-
+    if "anim" in nl: en_anim = True
+    if nl == "skins": en_skins = True
+    if en_anim or en_skins: return
     for k, v in armas.items():
         if k in nl:
             arma = v
             break
-
     if "children" in nodo:
         for h in nodo["children"]:
             procesar(h, arma, en_anim, en_skins)
@@ -141,4 +133,4 @@ out_file = os.path.join(cfg_dir, "Bloxstrike.json")
 with open(out_file, "w", encoding="utf-8") as f:
     json.dump(data, f, indent=2)
 
-print(f"INSTALACION COMPLETA! Se vincularon {total} sonidos en: {out_file}")
+print(f"INSTALACION COMPLETA! Carpeta weapons creada y {total} sonidos vinculados en: {out_file}")
