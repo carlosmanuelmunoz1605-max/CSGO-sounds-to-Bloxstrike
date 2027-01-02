@@ -653,6 +653,20 @@ class BloxStrikeApp(ctk.CTk):
                         g_path = s_dir / gtype
                         if g_path.is_dir():
                             weapons_paths.append((f"{side} - {gtype}", str(g_path)))
+        elif category in ("Knives", "Knifes"):
+            allowed = {"karambit", "skeletonknife"}
+            if cat_dir.is_dir():
+                for w in sorted(os.listdir(cat_dir)):
+                    w_path = cat_dir / w
+                    if not w_path.is_dir():
+                        continue
+                    if norm_key(w) in allowed:
+                        weapons_paths.append((w, str(w_path)))
+                    elif norm_key(w) in ("ct", "t"):
+                        for knife in sorted(os.listdir(w_path)):
+                            knife_path = w_path / knife
+                            if knife_path.is_dir() and norm_key(knife) in allowed:
+                                weapons_paths.append((f"{w} - {knife}", str(knife_path)))
         else:
             if cat_dir.is_dir():
                 for w in sorted(os.listdir(cat_dir)):
@@ -660,6 +674,13 @@ class BloxStrikeApp(ctk.CTk):
                     if w_path.is_dir():
                         weapons_paths.append((w, str(w_path)))
 
+        if category == "Gloves":
+            ctk.CTkLabel(
+                self.container,
+                text="AVISO: Gloves CT tienen IDs pendientes de correccion. Las skins se muestran, pero pueden fallar al equiparse.",
+                text_color=ACCENT_GOLD, wraplength=900,
+                font=("SF Pro Text", 13, "bold")
+            ).pack(pady=(12, 0))
         scroll = ctk.CTkScrollableFrame(self.container, fg_color="transparent")
         scroll.pack(expand=True, fill="both", padx=55, pady=22)
         scroll.columnconfigure((0, 1, 2, 3), weight=1)
@@ -1278,7 +1299,7 @@ def main():
     shutil.copytree(built_app, target_app)
     shutil.rmtree(build_tmp, ignore_errors=True)
 
-    shortcut = REPO_ROOT / "SkinChanger.app"
+    shortcut = FLEASION_DIR / "SkinChanger.app"
     if shortcut.is_symlink():
         shortcut.unlink()
     if not shortcut.exists():
